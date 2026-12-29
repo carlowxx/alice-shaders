@@ -1,6 +1,6 @@
 {
- "versao": "2.9.25",
- "novidade": "6 arcos lendarios, covil dos gemeos, armas no J, asa do dragao mais suave",
+ "versao": "2.9.26",
+ "novidade": "covil proprio para o casal de dragoes, com ovo garantido",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.9.25.jar",
-   "sha256": "8d54a1e7b53c3db0435fd6d4a40441f3e279fa77285b59bba889c66ad42251af"
+   "caminho": "mods/arvore-de-classes-2.9.26.jar",
+   "sha256": "78102ed541ce03ca5fd8e346362955d883091c4896bf0fc10266745f787e2b9a"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
