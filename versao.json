@@ -1,6 +1,6 @@
 {
- "versao": "2.9.24",
- "novidade": "Armas e armaduras de escama de dragão, com versão dracônica de tudo que tem poder.",
+ "versao": "2.9.25",
+ "novidade": "6 arcos lendarios, covil dos gemeos, armas no J, asa do dragao mais suave",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.9.24.jar",
-   "sha256": "e703c3dca9832eacd1c4625030000ddaf96e9e2a497856df4f465da1e227d2ad"
+   "caminho": "mods/arvore-de-classes-2.9.25.jar",
+   "sha256": "8d54a1e7b53c3db0435fd6d4a40441f3e279fa77285b59bba889c66ad42251af"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
@@ -97,7 +97,7 @@
   },
   {
    "caminho": "config/skywyrms.json",
-   "sha256": "df81f4c21447d9eb84446bdce482c1e436c75d41916886e4e1cd80ff015a2d7a"
+   "sha256": "a1145cf3cab0caa2e7d04ee1d2b81c0868e68f8858f4f8f6592957ab2f49a9c0"
   },
   {
    "caminho": "config/supplementaries-common.json",
