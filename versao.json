@@ -1,6 +1,6 @@
 {
- "versao": "2.9.26",
- "novidade": "covil proprio para o casal de dragoes, com ovo garantido",
+ "versao": "2.9.27",
+ "novidade": "Cranio de Peixe Esqueletico equilibrado",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.9.26.jar",
-   "sha256": "78102ed541ce03ca5fd8e346362955d883091c4896bf0fc10266745f787e2b9a"
+   "caminho": "mods/arvore-de-classes-2.9.27.jar",
+   "sha256": "4b4365564ba82ab612676bce4ec0c4fe646fa771c9718d34a485deb473beddd9"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
