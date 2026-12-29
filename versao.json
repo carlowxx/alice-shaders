@@ -1,6 +1,6 @@
 {
- "versao": "2.10.0",
- "novidade": "Luvas do Ladino, do ferro ate a Draconica; pacote do CurseForge corrigido",
+ "versao": "2.11.0",
+ "novidade": "Mago com mana, pocoes de mana e runas de recarga",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.10.0.jar",
-   "sha256": "c0a1fd6e136445d9331bbdadde52fcfe82dc0db3f1a4addf410b259f7ff5dcc4"
+   "caminho": "mods/arvore-de-classes-2.11.0.jar",
+   "sha256": "05504cc6bdff2dd97b3b8a00beda9ec92f224b9fc6761c6b93bb24f2c3f3a5c7"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
