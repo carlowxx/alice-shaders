@@ -1,6 +1,6 @@
 {
- "versao": "2.11.0",
- "novidade": "Mago com mana, pocoes de mana e runas de recarga",
+ "versao": "2.12.0",
+ "novidade": "Mago: Alt e scroll, Grimorio com 7 magias, escudo em amigo e bicho",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.11.0.jar",
-   "sha256": "05504cc6bdff2dd97b3b8a00beda9ec92f224b9fc6761c6b93bb24f2c3f3a5c7"
+   "caminho": "mods/arvore-de-classes-2.12.0.jar",
+   "sha256": "7a013abff0820fec2834caf1c6db2be9310f3cf2c531b47b14666d34131cefb8"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
