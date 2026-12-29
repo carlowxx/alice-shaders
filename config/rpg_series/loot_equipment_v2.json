@@ -1,0 +1,18 @@
+{
+  "behavior": {
+    "class_affiliation_enabled": true,
+    "class_affiliation_extra_weight": 3.0,
+    "class_affiliation_weight_operation": "MULTIPLY",
+    "class_affiliation_include_team": true
+  },
+  "injectors": {},
+  "regex_injectors": {},
+  "fallback": {
+    "rolls_multiplier": 0.0,
+    "max_rolls": 0.0,
+    "tables": "~:chests/",
+    "blacklist": [],
+    "skip_tables_with_rpg_loot": true,
+    "entries": []
+  }
+}

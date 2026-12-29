@@ -1,0 +1,1898 @@
+{
+ "versao": "2.9.24",
+ "novidade": "Armas e armaduras de escama de dragão, com versão dracônica de tudo que tem poder.",
+ "nossos": [
+  "arvore-de-classes-",
+  "armas-equilibradas-",
+  "artefatos-no-tumulo-"
+ ],
+ "arquivos": [
+  {
+   "caminho": "mods/armas-equilibradas-1.0.0.jar",
+   "sha256": "faba228f2b2e595bfbee7d8279d5f03002c20a3c2e404f7c0024c6b13053ffbc"
+  },
+  {
+   "caminho": "mods/artefatos-no-tumulo-1.0.1.jar",
+   "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
+  },
+  {
+   "caminho": "mods/arvore-de-classes-2.9.24.jar",
+   "sha256": "e703c3dca9832eacd1c4625030000ddaf96e9e2a497856df4f465da1e227d2ad"
+  },
+  {
+   "caminho": "resourcepacks/Vidro-Bonito.zip",
+   "sha256": "73f21bfd20e5c40891b5c6f18d472ca5f1207d18946aa204af533d415003a7b2"
+  },
+  {
+   "caminho": "config/alexsmobs-common.json",
+   "sha256": "2893d467aaa5eaa3e7d8017641e752497e01c3c82b9eccdedc41a9a226aa3fe0"
+  },
+  {
+   "caminho": "config/basicweapons.properties",
+   "sha256": "0f4f71e23a78737286b5e46f58006da319feb95a2df753eb66ef54b41032de73"
+  },
+  {
+   "caminho": "config/betterarcheology.jsonc",
+   "sha256": "3308812ac04a345a093f7fdaf3891bfa21b633e9f50f586972e957417d3454c9"
+  },
+  {
+   "caminho": "config/cardinal-components-api.properties",
+   "sha256": "8d3ae8c9240fc60475fbb98a87b7e2e0874703b173a449fb346fb0857ada7bba"
+  },
+  {
+   "caminho": "config/createaddition-common.json",
+   "sha256": "11c6d167907d296ad9655da70cded4e1b986465ed2325fc6f6847094c2ebef9d"
+  },
+  {
+   "caminho": "config/ctov.json",
+   "sha256": "d601a821cd900e249fac9663d554827eff25c2cf6aab98339e75103c2a0a5061"
+  },
+  {
+   "caminho": "config/fallingtree.json",
+   "sha256": "9704d03d869a866e68c5e783025c8720df6d35e3e76c56080e08e9bf6473a341"
+  },
+  {
+   "caminho": "config/farmersdelight-common.json",
+   "sha256": "05209443954d7c9923fc66790404aa0351bc2be3ee071042f56ffcaa7244660b"
+  },
+  {
+   "caminho": "config/forgeconfigapiport.toml",
+   "sha256": "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
+  },
+  {
+   "caminho": "config/friendsandfoes.json",
+   "sha256": "a91aa938897aad0ea78363f8640d5557d7b09ab4562f939e9b9849d29bc9a7b1"
+  },
+  {
+   "caminho": "config/gravesog.properties",
+   "sha256": "056e126a9ef538f7f689290b7ecb7d7370bba7be6ba93cd8877caa9b7229b28b"
+  },
+  {
+   "caminho": "config/hangglider-server.toml",
+   "sha256": "98f6f80453179175251694c2e403c1eb8ec9c1e2edd26a021f3014aa012c2620"
+  },
+  {
+   "caminho": "config/iceandfire-common.toml",
+   "sha256": "93d3482fd6abc8d9b337c42b9d4a4eb9fb9deca1cc48321561abe19532aef9b6"
+  },
+  {
+   "caminho": "config/inventoryessentials-common.toml",
+   "sha256": "f000800768c97fe15cd73d00085ea5da45a6f2d7c134989bc5a5a32e44f32a3e"
+  },
+  {
+   "caminho": "config/lithostitched.json",
+   "sha256": "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
+  },
+  {
+   "caminho": "config/moogs_structures.json",
+   "sha256": "c3516a4b53c902c0533869f7e0a83401a5273d75d4c92eab77a24ddb8f3374b8"
+  },
+  {
+   "caminho": "config/moonlight-common.json",
+   "sha256": "f9a9f79c64b9c6c3c7243808d32f172bf011764428607d225e60443017c410f0"
+  },
+  {
+   "caminho": "config/packedup-common.toml",
+   "sha256": "39516a5a4ab8013de9e9e7c440c6c47170dec0794eecb61d398ea132c2649aa0"
+  },
+  {
+   "caminho": "config/skywyrms.json",
+   "sha256": "df81f4c21447d9eb84446bdce482c1e436c75d41916886e4e1cd80ff015a2d7a"
+  },
+  {
+   "caminho": "config/supplementaries-common.json",
+   "sha256": "2c3cc2cf01918b05e88f37c7915a8857b0b50d1bde80017283f247a6aad5d866"
+  },
+  {
+   "caminho": "config/terrablender.toml",
+   "sha256": "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
+  },
+  {
+   "caminho": "config/toms_storage.json",
+   "sha256": "fe9bba01d323a80ceb0752143bb717708110ab6d8d3c87b32055728f81366a0d"
+  },
+  {
+   "caminho": "config/trashslot-common.toml",
+   "sha256": "3349153e9cb33227c5fd3b597fcea5ccbd480a6e5396b19004cbea07365ec433"
+  },
+  {
+   "caminho": "config/trinkets.json",
+   "sha256": "dee1733e9dfbad1918f509f04c83ec4e0f30a6f8ca178e880e9c4e5997147770"
+  },
+  {
+   "caminho": "config/twilightforest-common.toml",
+   "sha256": "49b34ce859700fc7ea9b6b4970179aef7f670ab862d5c59a3dd5ff68b7e48c01"
+  },
+  {
+   "caminho": "config/twilightforest-server.toml",
+   "sha256": "a6e87762644fc91ab2616f61eefaae8eb9e21f1187782a62791920ff7b527f47"
+  },
+  {
+   "caminho": "config/variantsandventures.json",
+   "sha256": "0a457363ec090970226992f98a1d7f55d64ff9736add284d673eb01e4ff823bb"
+  },
+  {
+   "caminho": "config/waystones-common.toml",
+   "sha256": "aa59649fa2961b130971968cca61e23ee103bdf8274ef55d657e9fb58b8a0539"
+  },
+  {
+   "caminho": "config/worldbosses.json",
+   "sha256": "31c9d28400ac20bb9748e073313c1e9151a6e2edf7e7c8f549f59392e7c36115"
+  },
+  {
+   "caminho": "config/yacl.json5",
+   "sha256": "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+  },
+  {
+   "caminho": "config/alexsmobs/alligator_snapping_turtle_spawns.json",
+   "sha256": "b2c962e1ec2f65014b97c16621dc6cb8820caac55e993f2db5f826fa87e7dbe0"
+  },
+  {
+   "caminho": "config/alexsmobs/anaconda_spawns.json",
+   "sha256": "8e15d68e53a141d14643fba55f3cc63448dee4c94550d825d0da59b51f995ea0"
+  },
+  {
+   "caminho": "config/alexsmobs/anteater_spawns.json",
+   "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+  },
+  {
+   "caminho": "config/alexsmobs/bald_eagle_spawns.json",
+   "sha256": "f0f1a3d700fac98d9e477b1f110ca56523d1850c0640918a1e5d9f9da15bf211"
+  },
+  {
+   "caminho": "config/alexsmobs/banana_slug_spawns.json",
+   "sha256": "ef4ea5b1a4900421e985933a4dcc81ac0cfd1e40249d87475524fea60642e477"
+  },
+  {
+   "caminho": "config/alexsmobs/bison_spawns.json",
+   "sha256": "b95a9b0b1b80ebbf3d7ea6027aa6265e07c1914c068dd18f8bebb0786b1a237c"
+  },
+  {
+   "caminho": "config/alexsmobs/blobfish_spawns.json",
+   "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+  },
+  {
+   "caminho": "config/alexsmobs/blue_jay_spawns.json",
+   "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644"
+  },
+  {
+   "caminho": "config/alexsmobs/bone_serpent_spawns.json",
+   "sha256": "652c2a676464495dff29204b33fee2b1db081c94f841f3e368b06f9f416ef231"
+  },
+  {
+   "caminho": "config/alexsmobs/bunfungus_spawns.json",
+   "sha256": "27e113507e31a182ed76fa02064ae58452536fbd2d8e26853cdd66cbafa28157"
+  },
+  {
+   "caminho": "config/alexsmobs/cachalot_whale_beached_spawns.json",
+   "sha256": "73b8f83ddfa936642b38af1003e3c47eab6f089ad61612ee5181137409038f57"
+  },
+  {
+   "caminho": "config/alexsmobs/cachalot_whale_spawns.json",
+   "sha256": "5a5927a66e1c24d8b386cb13d4415df2d1dd3522c88ef758137d9150b8787857"
+  },
+  {
+   "caminho": "config/alexsmobs/caiman_spawns.json",
+   "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753"
+  },
+  {
+   "caminho": "config/alexsmobs/capuchin_monkey_spawns.json",
+   "sha256": "83b68d395236771ae9276f48b2988cfa9eb65e14dc41531b37a6b4e77c64859a"
+  },
+  {
+   "caminho": "config/alexsmobs/catfish_spawns.json",
+   "sha256": "f6d84836c75f15c7e6e675409790dfd332a1374c86ac29a9c21f75cf0df7403c"
+  },
+  {
+   "caminho": "config/alexsmobs/cave_centipede_spawns.json",
+   "sha256": "36b830b73b5ffe68683fa71398f9493c21253bfbd3b513f913d88a9c7e31eb2f"
+  },
+  {
+   "caminho": "config/alexsmobs/cockroach_spawns.json",
+   "sha256": "2d0c8e8200bbb68914c6946da08086cab49daaaeec7ecc9b8c8eba47d2c3c4a1"
+  },
+  {
+   "caminho": "config/alexsmobs/comb_jelly_spawns.json",
+   "sha256": "cf9ba87b0d2001543fe09d8f6a4c602c03644643a9bd49d1e9ca0b041ab4dc02"
+  },
+  {
+   "caminho": "config/alexsmobs/cosmaw_spawns.json",
+   "sha256": "8e1d05a9b4ab8b923ff4951ef391665f3bdd218d943152f6f1f57509786bc0f7"
+  },
+  {
+   "caminho": "config/alexsmobs/cosmic_cod_spawns.json",
+   "sha256": "aed14e990ed38ee78214b1ea4a15e06bca1b8d098e1e440596be9ab14e4403b8"
+  },
+  {
+   "caminho": "config/alexsmobs/crimson_mosquito_spawns.json",
+   "sha256": "1cf401388aea02d007e088bf7ca8e063220f1f912cd51a6dd70da57e046c0fd1"
+  },
+  {
+   "caminho": "config/alexsmobs/crocodile_spawns.json",
+   "sha256": "672e06a2a1c5956c40e339ecf6a3f3e33d3a653357abb3a2b86c38e763812a44"
+  },
+  {
+   "caminho": "config/alexsmobs/crow_spawns.json",
+   "sha256": "c05de2f6e7bb44fcc65dfe79a84dadabad92302a284765dfefa83021f2a17cd3"
+  },
+  {
+   "caminho": "config/alexsmobs/devils_hole_pupfish_spawns.json",
+   "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+  },
+  {
+   "caminho": "config/alexsmobs/dropbear_spawns.json",
+   "sha256": "ba40881477ddf8b05cd029b0e72e40c6926bec009b99d7dadf08a9abcb10d978"
+  },
+  {
+   "caminho": "config/alexsmobs/elephant_spawns.json",
+   "sha256": "cac271d780a6ed65db7b22e6944b6d456805d72b309865d6293ad6aa4f60c3e2"
+  },
+  {
+   "caminho": "config/alexsmobs/emu_spawns.json",
+   "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851"
+  },
+  {
+   "caminho": "config/alexsmobs/endergrade_spawns.json",
+   "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980"
+  },
+  {
+   "caminho": "config/alexsmobs/enderiophage_spawns.json",
+   "sha256": "846748f4f352dead7fae39221d653713b7cbd775eaf10f80e0dea86f4e9ccb9a"
+  },
+  {
+   "caminho": "config/alexsmobs/farseer.json",
+   "sha256": "d409ed44fc328b64361ed982c8c5612df84c54d08b8a36804f1ec492c1b24d93"
+  },
+  {
+   "caminho": "config/alexsmobs/flutter_spawns.json",
+   "sha256": "f729be2a0bc7bccc88cde40464f990d6074bfcf52a0d1d6719d8ebcd63c496ff"
+  },
+  {
+   "caminho": "config/alexsmobs/flying_fish_spawns.json",
+   "sha256": "5284c91ec65d12ee5849aa286d1973a488db3a95fdf1c1f3f19e883233511771"
+  },
+  {
+   "caminho": "config/alexsmobs/fly_spawns.json",
+   "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+  },
+  {
+   "caminho": "config/alexsmobs/frilled_shark_spawns.json",
+   "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+  },
+  {
+   "caminho": "config/alexsmobs/froststalker_spawns.json",
+   "sha256": "2cc43cdc9df3b20cc2eeb75a3c11736558f544571640607d08dec5c0a939c02d"
+  },
+  {
+   "caminho": "config/alexsmobs/gazelle_spawns.json",
+   "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0"
+  },
+  {
+   "caminho": "config/alexsmobs/gelada_monkey_spawns.json",
+   "sha256": "bc8333dbc284015ef6382e7b86ef4e65d0c0a3020a3c3749d8c6835a0609ca0f"
+  },
+  {
+   "caminho": "config/alexsmobs/giant_squid_spawns.json",
+   "sha256": "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+  },
+  {
+   "caminho": "config/alexsmobs/gorilla_spawns.json",
+   "sha256": "8c90151f66a632b01e7b8f6998f72618720aae5362c1df0bdd7fefdb13cc20c8"
+  },
+  {
+   "caminho": "config/alexsmobs/grizzly_bear_spawns.json",
+   "sha256": "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644"
+  },
+  {
+   "caminho": "config/alexsmobs/guster_spawns.json",
+   "sha256": "e7f7b29482e6a7159cde6cac5ee881ce21006c3af8afbac0f8862380ee890d2d"
+  },
+  {
+   "caminho": "config/alexsmobs/hammerhead_shark_spawns.json",
+   "sha256": "b327b0296c63cad3aba49394539ec75ed74804fa23742ecb44151da0c2cb6262"
+  },
+  {
+   "caminho": "config/alexsmobs/hummingbird_spawns.json",
+   "sha256": "6aa305d47ca32364d445c04c8a20da36a7ccef97955c27e834d4114604d2785d"
+  },
+  {
+   "caminho": "config/alexsmobs/jerboa_spawns.json",
+   "sha256": "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+  },
+  {
+   "caminho": "config/alexsmobs/kangaroo_spawns.json",
+   "sha256": "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851"
+  },
+  {
+   "caminho": "config/alexsmobs/komodo_dragon_spawns.json",
+   "sha256": "15ec4df7835e1b537c5c17e868fad1989afa121f40b025b4532470284e42838b"
+  },
+  {
+   "caminho": "config/alexsmobs/laviathan_spawns.json",
+   "sha256": "07d0215377f12f1299ec46b6277426c3cf957aa1d310c97fa943cdf5ace8d260"
+  },
+  {
+   "caminho": "config/alexsmobs/leafcutter_anthill_spawns.json",
+   "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+  },
+  {
+   "caminho": "config/alexsmobs/lobster_spawns.json",
+   "sha256": "bb0c918e8dbd4d003417a1bcabb38b8433d1f9be95fe6f8feef95d30616b49a7"
+  },
+  {
+   "caminho": "config/alexsmobs/maned_wolf_spawns.json",
+   "sha256": "8483d96341369b430ff2ebfebd7562b0c58c40b96be541cc88189fc696606a0d"
+  },
+  {
+   "caminho": "config/alexsmobs/mantis_shrimp_spawns.json",
+   "sha256": "fdeec28104444939401b76a5ef855e045a65ac017a6cb5a95c4fe2b1efd34f41"
+  },
+  {
+   "caminho": "config/alexsmobs/mimicube_spawns.json",
+   "sha256": "f56695c60bf45ccd06c91a7efc6d0cc4d364aee4d0ba93d69d6de7a89e772fe1"
+  },
+  {
+   "caminho": "config/alexsmobs/mimic_octopus_spawns.json",
+   "sha256": "b1d2212502e10784f9570d8532760ac633ba92b1ca5582cb82262cca1b309aa5"
+  },
+  {
+   "caminho": "config/alexsmobs/moose_spawns.json",
+   "sha256": "e32817696a069841bdafd69ba3e395b7bd72602ccc4df8468279b0ee7e8ac236"
+  },
+  {
+   "caminho": "config/alexsmobs/mudskipper_spawns.json",
+   "sha256": "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753"
+  },
+  {
+   "caminho": "config/alexsmobs/mungus_spawns.json",
+   "sha256": "27e113507e31a182ed76fa02064ae58452536fbd2d8e26853cdd66cbafa28157"
+  },
+  {
+   "caminho": "config/alexsmobs/murmur.json",
+   "sha256": "36b830b73b5ffe68683fa71398f9493c21253bfbd3b513f913d88a9c7e31eb2f"
+  },
+  {
+   "caminho": "config/alexsmobs/orca_spawns.json",
+   "sha256": "42a7171b73061d1fb46f88e26dc47cdab4ab4a81b7c145e21ac00dd6692e9439"
+  },
+  {
+   "caminho": "config/alexsmobs/platypus_spawns.json",
+   "sha256": "2c6fb5fda7290ea523340da5c43379f832deb3b05a4787fcc2a1875c6c372b41"
+  },
+  {
+   "caminho": "config/alexsmobs/potoo_spawns.json",
+   "sha256": "59c5832a40ef0e7212a4d499862f931a5dfcd3ff6d68598153f1274191b0939d"
+  },
+  {
+   "caminho": "config/alexsmobs/raccoon_spawns.json",
+   "sha256": "041ae6f0d8066aa98ecc3a25dfd16cbd044d201a9fa5c75f132dd357eef7e901"
+  },
+  {
+   "caminho": "config/alexsmobs/rain_frog_spawns.json",
+   "sha256": "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+  },
+  {
+   "caminho": "config/alexsmobs/rattlesnake_spawns.json",
+   "sha256": "cc788f89838e3922dd1d01d0c304559b1312d9e858f423f8093ef7d4053c6c28"
+  },
+  {
+   "caminho": "config/alexsmobs/rhinoceros_spawns.json",
+   "sha256": "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0"
+  },
+  {
+   "caminho": "config/alexsmobs/roadrunner_spawns.json",
+   "sha256": "cc788f89838e3922dd1d01d0c304559b1312d9e858f423f8093ef7d4053c6c28"
+  },
+  {
+   "caminho": "config/alexsmobs/rocky_roller_spawns.json",
+   "sha256": "a8b7d484adc606e3642d18ed3d8a7b23e60f83c46a17fa142d135d67b3393806"
+  },
+  {
+   "caminho": "config/alexsmobs/seagull_spawns.json",
+   "sha256": "4dca182ebef46ea0076b8e8066add18f69527cf2f81da83e77e0409127c92dc4"
+  },
+  {
+   "caminho": "config/alexsmobs/seal_spawns.json",
+   "sha256": "e3e339f2e42cac6d94ba7e3c270a5015e6eb0c5bd5cd8da43744233e71716723"
+  },
+  {
+   "caminho": "config/alexsmobs/shoebill_spawns.json",
+   "sha256": "56e9173a4dd8c19b42884157a155589cb43f7fb12ea8973f045f4c6d2b601f56"
+  },
+  {
+   "caminho": "config/alexsmobs/skelewag_spawns.json",
+   "sha256": "353fb24ad5592af296807a73bf7af8d3520521ab98f52967d03506ba72a4847c"
+  },
+  {
+   "caminho": "config/alexsmobs/skreecher_spawns.json",
+   "sha256": "b287b6c17a75be79c9711f2ec0d1f289d7a67eb260c3d693def993c2fbb064ff"
+  },
+  {
+   "caminho": "config/alexsmobs/skunk_spawns.json",
+   "sha256": "8454cdf8d7ceed92e8f7bf6a26074190646199d382852b88cf59309cbc0dc5f9"
+  },
+  {
+   "caminho": "config/alexsmobs/snow_leopard_spawns.json",
+   "sha256": "062dfadb1d57364c8a45170f5cd6c6a89797ff48f52f51865b5bb06533c1ad63"
+  },
+  {
+   "caminho": "config/alexsmobs/soul_vulture_spawns.json",
+   "sha256": "f98bf4c1d1b0921b3c02d21d4d850df1aae1d31374caabce1cf288a84f7b44f6"
+  },
+  {
+   "caminho": "config/alexsmobs/spectre_spawns.json",
+   "sha256": "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980"
+  },
+  {
+   "caminho": "config/alexsmobs/straddler_spawns.json",
+   "sha256": "63afa20424aad66f25af4dcaa09a4f8b94055968e07b1d16d6cf6e37ac57df1c"
+  },
+  {
+   "caminho": "config/alexsmobs/stradpole_spawns.json",
+   "sha256": "63afa20424aad66f25af4dcaa09a4f8b94055968e07b1d16d6cf6e37ac57df1c"
+  },
+  {
+   "caminho": "config/alexsmobs/sugar_glider_spawns.json",
+   "sha256": "cec5208e2e9f12aa8ce13d0f6d34a18500a77d143441c9b511df21c623fe368f"
+  },
+  {
+   "caminho": "config/alexsmobs/sunbird_spawns.json",
+   "sha256": "7b82ff39e191bd213cd8ecf06ff9a78c4658e6f6b9d8b48a4fcc4017e7268cb5"
+  },
+  {
+   "caminho": "config/alexsmobs/tarantula_hawk_spawns.json",
+   "sha256": "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+  },
+  {
+   "caminho": "config/alexsmobs/tasmanian_devil_spawns.json",
+   "sha256": "a96fdeb86ba5974cbde7d8ed5f36883b21567209890f077e5d2f967f6e71c558"
+  },
+  {
+   "caminho": "config/alexsmobs/terrapin_spawns.json",
+   "sha256": "2c6fb5fda7290ea523340da5c43379f832deb3b05a4787fcc2a1875c6c372b41"
+  },
+  {
+   "caminho": "config/alexsmobs/tiger_spawns.json",
+   "sha256": "f88fc1b519759fe41347afca59030619365e173c577e8c1adfcb88777078d066"
+  },
+  {
+   "caminho": "config/alexsmobs/toucan_spawns.json",
+   "sha256": "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+  },
+  {
+   "caminho": "config/alexsmobs/triops_spawns.json",
+   "sha256": "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+  },
+  {
+   "caminho": "config/alexsmobs/tusklin_spawns.json",
+   "sha256": "f77be9f2dd0db0b9a0861b122ba11bee27434cddf7b2f25c2235685051630e45"
+  },
+  {
+   "caminho": "config/alexsmobs/underminer.json",
+   "sha256": "2d0c8e8200bbb68914c6946da08086cab49daaaeec7ecc9b8c8eba47d2c3c4a1"
+  },
+  {
+   "caminho": "config/alexsmobs/void_worm_spawns.json",
+   "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273"
+  },
+  {
+   "caminho": "config/alexsmobs/warped_mosco_spawns.json",
+   "sha256": "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273"
+  },
+  {
+   "caminho": "config/alexsmobs/warped_toad_spawns.json",
+   "sha256": "72126b26d7f3ae03b80df97dd103e0cec87d10829e86ac8b08da23abc7b318d8"
+  },
+  {
+   "caminho": "config/artifacts/general.toml",
+   "sha256": "46d2125381e3c1d76f9fc2c0e438dbd1c685394997691093624e98fc62cf2fcd"
+  },
+  {
+   "caminho": "config/artifacts/items.toml",
+   "sha256": "ffa9551ff4a720cb1711f6f62e68712840306c389a01a58b7d15404473fdc806"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/attack_burning_duration.json",
+   "sha256": "2b35471191429cb7b18be98f70f23a3ea36ddf0d984a5a3f6a492ce3b3a1dba5"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/drinking_speed.json",
+   "sha256": "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/eating_speed.json",
+   "sha256": "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/entity_experience.json",
+   "sha256": "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/flatulence.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/invincibility_ticks.json",
+   "sha256": "f2b86540287515290388f49a96e00e5e9ae90abe7332b9beeb44870d0e30c206"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/mount_speed.json",
+   "sha256": "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/movement_speed_on_snow.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/slip_resistance.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/sprinting_speed.json",
+   "sha256": "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/sprinting_step_height.json",
+   "sha256": "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/swim_speed.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/artifacts/villager_reputation.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/combat_roll/count.json",
+   "sha256": "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7"
+  },
+  {
+   "caminho": "config/attributefix/combat_roll/distance.json",
+   "sha256": "1ce1d993eacf6127a56db7cab0c58913325e0669c978478dc125eb3e5cf7f650"
+  },
+  {
+   "caminho": "config/attributefix/combat_roll/recharge.json",
+   "sha256": "ea7104e2b74187ed3ef3267be09a516141759dfc79009c94f833f3be43fe76d9"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/armor.json",
+   "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/armor_toughness.json",
+   "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/attack_damage.json",
+   "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/attack_knockback.json",
+   "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/attack_speed.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/block_break_speed.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/block_interaction_range.json",
+   "sha256": "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/burning_time.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/camera_distance.json",
+   "sha256": "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/entity_interaction_range.json",
+   "sha256": "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/explosion_knockback_resistance.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/fall_damage_multiplier.json",
+   "sha256": "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/flying_speed.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/follow_range.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/gravity.json",
+   "sha256": "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/jump_strength.json",
+   "sha256": "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/knockback_resistance.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/luck.json",
+   "sha256": "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/max_absorption.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/max_health.json",
+   "sha256": "9d0ae1c8fda340e80aac17df9999ec1e9c7396a2327f63a40ea8006991201305"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/mining_efficiency.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/movement_efficiency.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/movement_speed.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/oxygen_bonus.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/safe_fall_distance.json",
+   "sha256": "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/scale.json",
+   "sha256": "0e28210686e7f216d46ba0fee2508c263c7c39e26fb6d8380404789d3185e73a"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/sneaking_speed.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/spawn_reinforcements.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/step_height.json",
+   "sha256": "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/submerged_mining_speed.json",
+   "sha256": "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/sweeping_damage_ratio.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/tempt_range.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/water_movement_efficiency.json",
+   "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/waypoint_receive_range.json",
+   "sha256": "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
+  },
+  {
+   "caminho": "config/attributefix/minecraft/waypoint_transmit_range.json",
+   "sha256": "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
+  },
+  {
+   "caminho": "config/attributefix/spell_engine/damage_taken.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_engine/evasion_chance.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_engine/healing_taken.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/arcane.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/critical_chance.json",
+   "sha256": "71d42d76b84bb16b483000c34bd52899c1d900405479f8134dc58ddc92f5d03d"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/critical_damage.json",
+   "sha256": "71d42d76b84bb16b483000c34bd52899c1d900405479f8134dc58ddc92f5d03d"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/fire.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/frost.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/generic.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/haste.json",
+   "sha256": "41170b7b4d990e5f28fde8585b3d51e22da4e44a6b5a918c8dea304ea10457bb"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/healing.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/lightning.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/resistance.generic.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/spell_power/soul.json",
+   "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+  },
+  {
+   "caminho": "config/attributefix/twilightforest/clone_count.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/twilightforest/max_shield_strength.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/attributefix/twilightforest/minion_count.json",
+   "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+  },
+  {
+   "caminho": "config/bettercombat/fallback_compatibility.json",
+   "sha256": "64f3873d2722f9e702dca922d1f5fff8f6522b3b7f64ee0dd6a7028549ce2887"
+  },
+  {
+   "caminho": "config/bettercombat/server.json5",
+   "sha256": "1e5baf044fc358e470d9979a471b0bffcd8f54130023eb6523d9b3d3ea21ce0f"
+  },
+  {
+   "caminho": "config/bettercombat/weapon_trails.json",
+   "sha256": "fd14cc025b6d6c54bc2ddff136f0298c0ba132dbe98c2c9c845b47b8286fc45c"
+  },
+  {
+   "caminho": "config/biomesoplenty/biome_toggles.json",
+   "sha256": "4aac664fd2075e0f7915fcf2f7ee7cc61b79e81e2a03049e8d11cba8e706b677"
+  },
+  {
+   "caminho": "config/biomesoplenty/gameplay.toml",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "caminho": "config/biomesoplenty/generation.toml",
+   "sha256": "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030"
+  },
+  {
+   "caminho": "config/combat_roll/hud_config.json",
+   "sha256": "cc0fd7f0a6ba482ad46a0078ce3f01984d9e187ca78499e4381112d31bea5271"
+  },
+  {
+   "caminho": "config/combat_roll/server.json5",
+   "sha256": "a0e780d553672b99100186cfbddf17714da5c0e3eca4a603517bc124008560b5"
+  },
+  {
+   "caminho": "config/create/common.json",
+   "sha256": "c87fcc5c79d37ee3bfc9de5226cd1d360a2595648b268e7b4d7d6fabe29ee2bd"
+  },
+  {
+   "caminho": "config/create/server.json",
+   "sha256": "6c36a991a84ae70119bf04ae1e19712cd47ea08c461b2d749bdf65a5bcbd37ac"
+  },
+  {
+   "caminho": "config/cristellib/auto_config_settings.json5",
+   "sha256": "de7b2c20171712fb50a7cce9481430d68a847bf669566ac8ac8957d32010e003"
+  },
+  {
+   "caminho": "config/cristellib/built_in_packs.json5",
+   "sha256": "76120cb769b1303ffdbd30a197e01e69692a9c111eb818a3b5a5272925343364"
+  },
+  {
+   "caminho": "config/cristellib/betterarcheology/structure_placement_config.json5",
+   "sha256": "5078df169acdafbe3308dea0ce88567f9d4aaf61ae4a34a531257b1f0b00f37c"
+  },
+  {
+   "caminho": "config/cristellib/betterarcheology/structure_toggle_config.json5",
+   "sha256": "02f1f3a85aeb74370911967f764e8833de50457baea9b32f6a248a9e6925f3ff"
+  },
+  {
+   "caminho": "config/cristellib/explorify/structure_placement_config.json5",
+   "sha256": "b62bc9f5047bc1c1b8b62e7d71b2314ad4349af5cef35c63144bad6fb0591ad2"
+  },
+  {
+   "caminho": "config/cristellib/explorify/structure_toggle_config.json5",
+   "sha256": "1923a4597e7ee5291a74ba8a97510340ef72f2202108c3895bf074031275e135"
+  },
+  {
+   "caminho": "config/cristellib/familia_arvore/structure_placement_config.json5",
+   "sha256": "59a0c9286e65af0ddb2aefb1a2c990a6392353036bcfda6389813657fc7c0193"
+  },
+  {
+   "caminho": "config/cristellib/familia_arvore/structure_toggle_config.json5",
+   "sha256": "d47167665b88d3678a62aab5397f34decc565ad333a872d4ecd55eaf61a42521"
+  },
+  {
+   "caminho": "config/cristellib/friendsandfoes/structure_placement_config.json5",
+   "sha256": "ca97a2590cc7ae0c1329c823bac323252024dd799cc715af570f14f02c2abfd0"
+  },
+  {
+   "caminho": "config/cristellib/friendsandfoes/structure_toggle_config.json5",
+   "sha256": "b5b83eeda68ec8e861f3de60a0fc66f04cf05df78fe4dda4254b8fe88649a1b1"
+  },
+  {
+   "caminho": "config/cristellib/iceandfire/structure_placement_config.json5",
+   "sha256": "fb4ebaa5c0386d85bd3da5aa90b5968e28196d35c011e43cf6a428240d9e1107"
+  },
+  {
+   "caminho": "config/cristellib/iceandfire/structure_toggle_config.json5",
+   "sha256": "bbb1415521e74a83595246607582e8b5e7459894e309dea40293e6fbf9931824"
+  },
+  {
+   "caminho": "config/cristellib/structory/structure_placement_config.json5",
+   "sha256": "19d928d5597c16cbf9b3a05144846d9dcd96a2b84987437a202fc8290699a05f"
+  },
+  {
+   "caminho": "config/cristellib/structory/structure_toggle_config.json5",
+   "sha256": "ba85a42dceba47a0409b32a3a48988de9e3867ee955f7064e308c92411c4e945"
+  },
+  {
+   "caminho": "config/cristellib/supplementaries/structure_placement_config.json5",
+   "sha256": "1ce6d4db0f4c319c66d4657c31346d19e74e5e22492cb7f41d51b27a8a4f6fdf"
+  },
+  {
+   "caminho": "config/cristellib/supplementaries/structure_toggle_config.json5",
+   "sha256": "c0d0209fed320e7ad7fbcb19fe9a18a5282da0f36bc27eb990514611e3bb77bc"
+  },
+  {
+   "caminho": "config/cristellib/twilightforest/structure_placement_config.json5",
+   "sha256": "7eee3e64cfc948aaefb0388a50aac5100a907f9cd0c87a7d059f1ba88c4002d5"
+  },
+  {
+   "caminho": "config/cristellib/twilightforest/structure_toggle_config.json5",
+   "sha256": "e9c862977b50e54df2c4b52db59e3d7b5f332b37ed145f054adc30d58434e88e"
+  },
+  {
+   "caminho": "config/cristellib/worldbosses/structure_placement_config.json5",
+   "sha256": "7a9292a6bc6fba3076b54be8e18051a72ff8be802670871489dd9b75a50139ce"
+  },
+  {
+   "caminho": "config/cristellib/worldbosses/structure_toggle_config.json5",
+   "sha256": "053605efe2c43143346b7052cecf4e0a99d6289c210b0fddd2246d6bd42001cd"
+  },
+  {
+   "caminho": "config/iceandfire/amphithere_biomes.json",
+   "sha256": "8c44f2cf4903712ff88743373cd6893b31226af031f9822ec63ae337abdbb4b0"
+  },
+  {
+   "caminho": "config/iceandfire/cockatrice_biomes.json",
+   "sha256": "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb"
+  },
+  {
+   "caminho": "config/iceandfire/cyclops_cave_biomes.json",
+   "sha256": "0ec4ed27179c0a74651de2fe91cc17024ca05bd598b7f8043ebb794ad6d16a3a"
+  },
+  {
+   "caminho": "config/iceandfire/deathworm_biomes.json",
+   "sha256": "b523a7784d36e8e7cb1be7edfcd038ed90fe450754cfefbc592dc7f03e507df0"
+  },
+  {
+   "caminho": "config/iceandfire/desert_myrmex_biomes.json",
+   "sha256": "b523a7784d36e8e7cb1be7edfcd038ed90fe450754cfefbc592dc7f03e507df0"
+  },
+  {
+   "caminho": "config/iceandfire/fire_dragon_biomes.json",
+   "sha256": "75f1d4b1b2bf048c55bc084b13dcae01bb9af54ae1964a069bbdb4c2b67e9bde"
+  },
+  {
+   "caminho": "config/iceandfire/fire_dragon_cave_biomes.json",
+   "sha256": "75f1d4b1b2bf048c55bc084b13dcae01bb9af54ae1964a069bbdb4c2b67e9bde"
+  },
+  {
+   "caminho": "config/iceandfire/fire_dragon_skeleton_biomes.json",
+   "sha256": "b523a7784d36e8e7cb1be7edfcd038ed90fe450754cfefbc592dc7f03e507df0"
+  },
+  {
+   "caminho": "config/iceandfire/fire_lily_biomes.json",
+   "sha256": "91b681f5966275440d0b40ff4168fc48ac84e12c8158b56c59b66adfe14ccdd2"
+  },
+  {
+   "caminho": "config/iceandfire/forest_troll_biomes.json",
+   "sha256": "071e4cf9db64d5771b17d2487d8229562311c584ce56a824abb478f2cc00a911"
+  },
+  {
+   "caminho": "config/iceandfire/frost_lily_biomes.json",
+   "sha256": "018600d94143d60075e39f280076e202d86f2e319bbf30fad90d9cd13c655579"
+  },
+  {
+   "caminho": "config/iceandfire/gorgon_temple_biomes.json",
+   "sha256": "0ec4ed27179c0a74651de2fe91cc17024ca05bd598b7f8043ebb794ad6d16a3a"
+  },
+  {
+   "caminho": "config/iceandfire/graveyard_biomes.json",
+   "sha256": "f3eda22d51f7f68953ddcb99cecae8bff6e4727c352885fb48f87d953e7f9fea"
+  },
+  {
+   "caminho": "config/iceandfire/hippocampus_biomes.json",
+   "sha256": "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_biomes.json",
+   "sha256": "1a581dd4e2fb50b8b3194607b0fd0656caf0b339901c6f5135523dc6d767bd09"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_black_biomes.json",
+   "sha256": "c482e650dee2fc71d0ba8726ebea20d78b9e345865449c57d5717ed55af05b37"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_brown_biomes.json",
+   "sha256": "66033a0a128f04e6703c67bc78ed1e03b9156c8621dd6149531343f8cd26adf7"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_chestnut_biomes.json",
+   "sha256": "cea9bafbdd782f062c5ce0c9e270852dcf76035443dd5ada3465630ecca7cf4a"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_creamy_biomes.json",
+   "sha256": "dd16c76d368fd696927c4d5b5cee80f682c0e7fe057af1a93e6cc9059b5abaab"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_dark_brown_biomes.json",
+   "sha256": "b35484778050a0803e2b883b4871d1b3d70a48280cf3d4337daf7f20cd5ed448"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_gray_biomes.json",
+   "sha256": "dbb0b4d04fe34c05a26f26df87d21967a4f6090670cfd6194e6de9badf254a1b"
+  },
+  {
+   "caminho": "config/iceandfire/hippogryph_white_biomes.json",
+   "sha256": "2f0b650866971342f63d4690b98f50ddb4d6493cc13621386bbd6d5bcd39a0c0"
+  },
+  {
+   "caminho": "config/iceandfire/hydra_cave_biomes.json",
+   "sha256": "5b2abc9d96879181a38e72eda635260f98b3c250a115cd3e7dd18df73be9c240"
+  },
+  {
+   "caminho": "config/iceandfire/ice_dragon_biomes.json",
+   "sha256": "bab7372777e468fccb77eba0216905071ed367e38f8f0ea5e49dbcc7d0e3da3c"
+  },
+  {
+   "caminho": "config/iceandfire/ice_dragon_cave_biomes.json",
+   "sha256": "bab7372777e468fccb77eba0216905071ed367e38f8f0ea5e49dbcc7d0e3da3c"
+  },
+  {
+   "caminho": "config/iceandfire/ice_dragon_skeleton_biomes.json",
+   "sha256": "018600d94143d60075e39f280076e202d86f2e319bbf30fad90d9cd13c655579"
+  },
+  {
+   "caminho": "config/iceandfire/jungle_myrmex_biomes.json",
+   "sha256": "8c44f2cf4903712ff88743373cd6893b31226af031f9822ec63ae337abdbb4b0"
+  },
+  {
+   "caminho": "config/iceandfire/lightning_dragon_biomes.json",
+   "sha256": "65ba1662b1a2c9b6f97c6a0f108ee1d1d0e928226d7fc1a05634e0a55329bbbf"
+  },
+  {
+   "caminho": "config/iceandfire/lightning_dragon_cave_biomes.json",
+   "sha256": "65ba1662b1a2c9b6f97c6a0f108ee1d1d0e928226d7fc1a05634e0a55329bbbf"
+  },
+  {
+   "caminho": "config/iceandfire/lightning_dragon_skeleton_biomes.json",
+   "sha256": "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb"
+  },
+  {
+   "caminho": "config/iceandfire/lightning_lily_biomes.json",
+   "sha256": "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb"
+  },
+  {
+   "caminho": "config/iceandfire/mausoleum_biomes.json",
+   "sha256": "b2741f930759c777b51c79d9a0193f27932d494a3b47ef0168e6c50fe65910cd"
+  },
+  {
+   "caminho": "config/iceandfire/mountain_troll_biomes.json",
+   "sha256": "66033a0a128f04e6703c67bc78ed1e03b9156c8621dd6149531343f8cd26adf7"
+  },
+  {
+   "caminho": "config/iceandfire/ore_gen_biomes.json",
+   "sha256": "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+  },
+  {
+   "caminho": "config/iceandfire/pixie_village_biomes.json",
+   "sha256": "692feb695ae4c4a2bc65a1ac37ef48c45e52a4699ee23cd966c0d238f297ac0c"
+  },
+  {
+   "caminho": "config/iceandfire/sapphire_gen_biomes.json",
+   "sha256": "018600d94143d60075e39f280076e202d86f2e319bbf30fad90d9cd13c655579"
+  },
+  {
+   "caminho": "config/iceandfire/sea_serpent_biomes.json",
+   "sha256": "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0"
+  },
+  {
+   "caminho": "config/iceandfire/siren_biomes.json",
+   "sha256": "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0"
+  },
+  {
+   "caminho": "config/iceandfire/snowy_troll_biomes.json",
+   "sha256": "c2ec6a21664e7b4e2ea550740c0003e722f719fdcc81095002b1780e2fd9ac54"
+  },
+  {
+   "caminho": "config/iceandfire/stymphalian_bird_biomes.json",
+   "sha256": "5b2abc9d96879181a38e72eda635260f98b3c250a115cd3e7dd18df73be9c240"
+  },
+  {
+   "caminho": "config/iceandfire/wandering_cyclops_biomes.json",
+   "sha256": "305b4c9d6974970efb1b018e752e3e238c576846a5231a103a48d83e705c7f76"
+  },
+  {
+   "caminho": "config/puffish_skills/config.json",
+   "sha256": "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
+  },
+  {
+   "caminho": "config/railways/common.json",
+   "sha256": "f8bacb6f5c774c0113c30c6e2b26cdd256ead5baaa4e4a27e178ad0789a54e09"
+  },
+  {
+   "caminho": "config/railways/server.json",
+   "sha256": "cf4d395512b35f2acd062de063e5d834a2c19d282a9995c02e1c74c90f9bb89a"
+  },
+  {
+   "caminho": "config/regions_unexplored/common.json",
+   "sha256": "df7fe94a938eebfcf87277ec223ae213cb7b9f848c64ef8ffd380bbb0d3769a2"
+  },
+  {
+   "caminho": "config/rpg_series/loot_equipment_v2.json",
+   "sha256": "4ee9aa4457d341d005a0a371cbffb730e15bc98e9776110b461b9f23e50a57f3"
+  },
+  {
+   "caminho": "config/rpg_series/loot_fallback_report.json",
+   "sha256": "7cf5e831b0c5f3d7f39c5e3d35c9bc3fc09b5676e2d86279672ec565c53f978f"
+  },
+  {
+   "caminho": "config/rpg_series/loot_misc.json",
+   "sha256": "57e565b27774a8a02f337e8555cd7c8021dbdf33a9fa8cc8e83bb91fa20858bf"
+  },
+  {
+   "caminho": "config/rpg_series/loot_scrolls_v2.json",
+   "sha256": "1a182054c030202cae03662f2680cdb747f3bb360b8358428675108ae547ac8b"
+  },
+  {
+   "caminho": "config/rpg_series/tag_cache.json",
+   "sha256": "d6279d4d2faa9ef7818ea22946c2fd25166ea18992d5f8595908a089f590a15c"
+  },
+  {
+   "caminho": "config/spell_engine/elemental_weaknesses.json",
+   "sha256": "6979c988ceab84dfaca3aacb4c60cfe067987f6a323c8eaddb911ffa9a257219"
+  },
+  {
+   "caminho": "config/spell_engine/hud_config.json",
+   "sha256": "b3342d39bea6633b095b67dcb7d6fbccf07ea9ddd19116ea4ca2cd747861f318"
+  },
+  {
+   "caminho": "config/spell_engine/server.json5",
+   "sha256": "f7850d79c034d7e6c1c9b7b380c03b7af41c9b8f93dbe2f0932cad5885925e78"
+  },
+  {
+   "caminho": "config/spell_engine/spell_container_templates_v2.json",
+   "sha256": "acd0869d6cce36ffe7a6f44db42c7ad8aa66183d94d05a9740484da9766bb972"
+  },
+  {
+   "caminho": "config/spell_engine/weapon_fallback.json",
+   "sha256": "28b844f16eb89d78d59acc71e1b07970c3088b2013795a51552eca116d8f1196"
+  },
+  {
+   "caminho": "config/spell_power/attributes.json",
+   "sha256": "d9dac360395eece6921915a07db4743ed9cbfc0f4bb747c780b6484c2299b04e"
+  },
+  {
+   "caminho": "config/towns_and_towers/structure_enable_or_disable_new.json5",
+   "sha256": "7c70e7df82d014a87dcb2defcf45d9654a22362283c7efe1f81f3b3c04290709"
+  },
+  {
+   "caminho": "config/towns_and_towers/structure_rarity_new.json5",
+   "sha256": "fe4ca0974aca38b27c94e3f1dc092f1688b54f27d9eaa728d61c6ccae4ca1313"
+  },
+  {
+   "caminho": "config/vanilla_structures/placement_structure_config.json5",
+   "sha256": "10fad560389f96ec7cb04966a0948b7fe5ba126559194fc81d7e53b8fd73c7ad"
+  },
+  {
+   "caminho": "config/vanilla_structures/toggle_structure_config.json5",
+   "sha256": "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d"
+  },
+  {
+   "caminho": "config/wizards/effects.json",
+   "sha256": "f7f87baeb823a0896dea5cf9d36ab40daa1459e309f3c3956e5b38551e2250e4"
+  },
+  {
+   "caminho": "config/wizards/equipment_v2.json",
+   "sha256": "25432c20e7cc2cd89cb1fcb27f18224a92aacdf1b9874737b050b2cf1b63fdc2"
+  },
+  {
+   "caminho": "config/wizards/summoned_entities.json",
+   "sha256": "177d6e60c92f76f62806a5bbde167f2ac6a0eb752cbee91adecbca6fb97489c2"
+  },
+  {
+   "caminho": "config/wizards/tweaks.json",
+   "sha256": "4568418cb62da85fa6a4a88a5c332d7c786ba3f4b872d7dfc05b09619b85c9ea"
+  },
+  {
+   "caminho": "config/wizards/villages.json",
+   "sha256": "4f7d44cb2b2588446db0886af941fb2c4194d15bfba7d303de1ca0d2879cff31"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dragon_raid_cache/common.json",
+   "sha256": "845b2b27af22d9a312ebf7815b3270b7bfffe07dd618af87069cf8348125df82"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dragon_raid_cache/epic.json",
+   "sha256": "07c3cfb1877b9f8968b3c81dd2c68883a5a7c386ae62347b72526a3f865f83b5"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dragon_raid_cache/legendary.json",
+   "sha256": "1fe04a5953459355f48bddbc43ba1b0d21245003eaffbbce1a4ad0ab47f628b2"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dragon_raid_cache/rare.json",
+   "sha256": "6ae2aa9753c720af0c9acf34a79cb492714e0af2bd47f02a6230298e760e708b"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dragon_raid_cache/settings.json",
+   "sha256": "5da773148dc82e2d4bf24dfc27a1bbe8feea6a839850ca7b6a0e70ce0c27463d"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dragon_raid_cache/uncommon.json",
+   "sha256": "323ac2d18407def10e5cde9f1424be7536d08c456d9311464f3c85d1c0520b2e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dune_raid_cache/common.json",
+   "sha256": "969b37faf3b840e4d93af7d5c1381eb9d21d7904e7bd9eb07659af2724754edd"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dune_raid_cache/epic.json",
+   "sha256": "c77d569c6a67dd24918176c7576e86e762824233b7c337d3df28883770bfe54e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dune_raid_cache/legendary.json",
+   "sha256": "f9385e13972ec735107a79999354b8304328c647163130eb33a970628917fe7b"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dune_raid_cache/rare.json",
+   "sha256": "8412dfcf6bf423cd709d6e4c32d8e210c3be17f8dd2e5f8b1514fa164b3ee34b"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dune_raid_cache/settings.json",
+   "sha256": "3ba83ac8f20599bcd1b876e790f0114eb6876575f076f2c70ec0a7fd22ca9f30"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/dune_raid_cache/uncommon.json",
+   "sha256": "ed702e859acbbe5f3976133c7d3fc69c1f168b0f21162203299521c18676daaa"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/griffin_raid_cache/common.json",
+   "sha256": "f1665466e427b944f9e63f4dd369ce68f04fd3c01a57897ea098ffa0d8d0f036"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/griffin_raid_cache/epic.json",
+   "sha256": "8abbde48a02b3039bdf72fb129c65b286aa68bb1d5e14d255c112e9514f81359"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/griffin_raid_cache/legendary.json",
+   "sha256": "a23836a7e87cbe7613e96bcb091b40ef9209514316a1cefd43124daf2057b077"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/griffin_raid_cache/rare.json",
+   "sha256": "81b5f355b05b3b3c92d33eb3490f271c375b4683b54cc330309b70039a11cceb"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/griffin_raid_cache/settings.json",
+   "sha256": "7adf2914c1ea7668224d8449c5fafc8983d3257fecd915117def621a64c73aaa"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/griffin_raid_cache/uncommon.json",
+   "sha256": "7041e3ed58cbe643b7531d6ce981089689c2e4db6acf62f3e92224c697681d31"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/infernal_raid_cache/common.json",
+   "sha256": "7b29357b8ab2eed4de2dcdead3a8a37695cfcd1177ac71aae974eec29841a24e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/infernal_raid_cache/epic.json",
+   "sha256": "cd19968a9809ce9013bd0c28dd3fa49e611a83e2de48f0dbd205651a8f35f6a0"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/infernal_raid_cache/legendary.json",
+   "sha256": "d55e6b59f49faaf4de0032458a00cd84643ecf37687b54dd703d632db1ee74e5"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/infernal_raid_cache/rare.json",
+   "sha256": "302fe9cde65be1fd9aac0356da39aa879039ef130e767fcc9bfcdede68ab9b8f"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/infernal_raid_cache/settings.json",
+   "sha256": "dd2c2dc4d00905595855201e68b9782b4240da5ed3b2792607aef83247157d21"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/infernal_raid_cache/uncommon.json",
+   "sha256": "3c42ccfbe1d27cfe36443ae38e68ddd006e2f5ecb5cfbaa2ebf96bb0c62b54df"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/primordial_raid_cache/common.json",
+   "sha256": "439074557b7d386742bac078ab2733eb1572d587c97ac949b155cb7dc744f5ff"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/primordial_raid_cache/epic.json",
+   "sha256": "95af8ed70c61fa2204b3e63f936489844676fdf8f197c796f6164dd917d625d7"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/primordial_raid_cache/legendary.json",
+   "sha256": "448eb2ab0aa2df89c00204f5ba366f02f42faa49277cad63017ac7019c4e3166"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/primordial_raid_cache/rare.json",
+   "sha256": "c503b385f0115fb0a83476810ec3bec01994294ece60070c276bfc6147ca60ab"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/primordial_raid_cache/settings.json",
+   "sha256": "40fc1b724a644c814275177b335e1a337d7b5498473a7409e4d04f03c2ec2f81"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/primordial_raid_cache/uncommon.json",
+   "sha256": "15547facb125b47ca21f900cfa9cc13948b5e2c592665156bb4b4c1a5d827a00"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/soul_raid_cache/common.json",
+   "sha256": "affa0bb86259d32a2c3655948183f63e4fbd2ae5e22f2e95df3a9e884caa51f7"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/soul_raid_cache/epic.json",
+   "sha256": "f6f18acf8c93924e90c058e6d2decb4895f437dae771dae8352c6f0b1ac2c379"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/soul_raid_cache/legendary.json",
+   "sha256": "cd9565631586b197713ad4f55ded7909027acad4f78a684e8f251704b5b2d78e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/soul_raid_cache/rare.json",
+   "sha256": "2ffd335a94c7d52b7cf43a94d9b73fdc8feae89358831d0b549a5f74ac043d7a"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/soul_raid_cache/settings.json",
+   "sha256": "f361beb09f537715e4fbd3fde4710f1a276a58798724a96c50f5509d50e62dbd"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/soul_raid_cache/uncommon.json",
+   "sha256": "433914038e4e51355b5ea3f8471eca26f8c37827ab455f7ef59b614e5b8af915"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/storm_raid_cache/common.json",
+   "sha256": "ebf72f97662540b17a5f2fcce9b6524dbc8ade1c2a2c90a7ea14a5b9a588d172"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/storm_raid_cache/epic.json",
+   "sha256": "b7dc631b0ead9b82bc215d35196f2f0e65d29e8c03df8ebd8f7cf940e0bfb81f"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/storm_raid_cache/legendary.json",
+   "sha256": "be029c712ad5fd20874e02f654e9607a6c6cdf0a66194a9462ccdf337b4570e3"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/storm_raid_cache/rare.json",
+   "sha256": "fbcbe6ed6193f0837fbe291ba9f4afff29813e64584f93e760a79bebc1d5d773"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/storm_raid_cache/settings.json",
+   "sha256": "153da67117f64154a5743db7d6c9ef43303a67bad39bea5ebae05b70a16347b8"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/storm_raid_cache/uncommon.json",
+   "sha256": "6a25a0cbb6756c0da7b944c379699fc7eaf6db7fd471276ba8af0e3878b8e5b7"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/umbral_raid_cache/common.json",
+   "sha256": "b0e86be33dfbbc41d98f634278e9d50235f472ee6e2f946ab4fe16a49dd53cdd"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/umbral_raid_cache/epic.json",
+   "sha256": "bd9f8394c255ab609b4ef7cfa607084195aaeafd449b14513fc5316ee69d93db"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/umbral_raid_cache/legendary.json",
+   "sha256": "415123044a12666ae8c5f367e356a2468ff8fc382fc6726fcb4f2dbde5f53bab"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/umbral_raid_cache/rare.json",
+   "sha256": "b2157d82ae2c53d6c986ad759b5ddf00b58b4988be601b8791e00db3516f7991"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/umbral_raid_cache/settings.json",
+   "sha256": "d329a1860fc474fc4b5b680dbedcefd9c37ac6a5c64a8ec87db9fec736429aa0"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/umbral_raid_cache/uncommon.json",
+   "sha256": "e625ff7bb0a8aaa02782ccd625ad074e4b096051f00ded7d7988417563b00ab1"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/verdant_raid_cache/common.json",
+   "sha256": "cec5959593d4255403111e96e69ba3997d10e6a20b89094f8e7f4dfad3f6915e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/verdant_raid_cache/epic.json",
+   "sha256": "83818a0550ed0f7ac0370ef389754b14bd94bda392dddf2963e6be471604d0ac"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/verdant_raid_cache/legendary.json",
+   "sha256": "278fbc0b00e8d065a54470fd07569add85d2484b9ed7f2bd3975e843b0c17828"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/verdant_raid_cache/rare.json",
+   "sha256": "f5efdc86f5b57e287a60726a084c761f9a8fe9066d109e8693a4fb04e74f15c2"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/verdant_raid_cache/settings.json",
+   "sha256": "22c9e59c98dab87e650f82742a87e7e378bb8e86badf187672224cd235433ea8"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/verdant_raid_cache/uncommon.json",
+   "sha256": "799b2d6de771a32a4f3a117665a42c2e656f83031855f3d2c6cd2e6211b2939e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/void_raid_cache/common.json",
+   "sha256": "75afec9ac77f29cb58bdb065d1f526ab790410bdd46e19be9df6010d9585733e"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/void_raid_cache/epic.json",
+   "sha256": "fa61df9aae59e1e2aa1b6e35cd4f3efdf63dbf2bbd272d43aa3041417f0f893f"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/void_raid_cache/legendary.json",
+   "sha256": "df6f4108af04127f91992019abab43b169e4e2b9ae8a3ac76decae1160fedaad"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/void_raid_cache/rare.json",
+   "sha256": "a194e5091a729c4bd970f81dbed56ebafacfb9146b738731f985b923c38c91f4"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/void_raid_cache/settings.json",
+   "sha256": "c0d449f9a70a191520654df7521c2bfd68f06f8639dbde06949c8731141e291a"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/void_raid_cache/uncommon.json",
+   "sha256": "556267605557b74f3ce36129b9b4f5f32f81ba2bc189233223fb5e0ebb112511"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/weaver_raid_cache/common.json",
+   "sha256": "0295cb1394f898501701dae003248cbfd6b1fb02ee0c540658633455ae868711"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/weaver_raid_cache/epic.json",
+   "sha256": "c9f21b76b63cf1157e7fffa0251f6cd4a3e54279d3941b0453f4be02e9baabd0"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/weaver_raid_cache/legendary.json",
+   "sha256": "5adec9b9424fcab2e11934d93037a9c04677048f996cd3ab9f3b8da7cd2c9308"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/weaver_raid_cache/rare.json",
+   "sha256": "7925b211e93d304415539a530816fada179be30a59725d896735d135c66fa177"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/weaver_raid_cache/settings.json",
+   "sha256": "bab486cf9fa26605677e936a974fbe107e7ef8eac91d0de363f9c06beb562d32"
+  },
+  {
+   "caminho": "config/worldbosses/raid_caches/weaver_raid_cache/uncommon.json",
+   "sha256": "2d711eb709fa101bb7b6ec0486cb6e36c264a0351a5ef6cde30f3e541ef730c7"
+  }
+ ],
+ "externos": [
+  {
+   "nome": "packedup-1.1.3-fabric-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10361/73/packedup-1.1.3-fabric-mc26.1.jar",
+   "sha1": "3aec363bca8e613a8298360e633d8f3ed2c71afc"
+  },
+  {
+   "nome": "FallingTree-26.1.2-25.jar",
+   "url": "https://edge.forgecdn.net/files/9264/745/FallingTree-26.1.2-25.jar",
+   "sha1": "3ab1430e1381249b868189081649fecd02b40afa"
+  },
+  {
+   "nome": "wizards-fabric-3.1.3.002+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9011/613/wizards-fabric-3.1.3.002%2b26.1.2.jar",
+   "sha1": "07d0e5d40766b4b42d4e8b0adbc5af6199e0ddd7"
+  },
+  {
+   "nome": "EmeraldEquipment-2.0.0-Fabric-26.1.2.jar",
+   "url": "",
+   "sha1": "0d34551911fefbd9833fa6632a030a4588a26d07"
+  },
+  {
+   "nome": "ogcore-fabric-26.1.2-1.5.0.jar",
+   "url": "https://edge.forgecdn.net/files/10340/449/ogcore-fabric-26.1.2-1.5.0.jar",
+   "sha1": "d81392636d9f215168c6e04c1338ff92af685b25"
+  },
+  {
+   "nome": "trashslot-fabric-26.1.2-26.1.2.5.jar",
+   "url": "https://edge.forgecdn.net/files/9406/266/trashslot-fabric-26.1.2-26.1.2.5.jar",
+   "sha1": "1fc27d51864d9b925508dd22a2482c3f9143378c"
+  },
+  {
+   "nome": "combat_roll-fabric-3.0.1+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8456/730/combat_roll-fabric-3.0.1%2b26.1.2.jar",
+   "sha1": "83249b18da5e540dad13640f3e36ef1818392890"
+  },
+  {
+   "nome": "spell_power-fabric-1.6.2+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8868/333/spell_power-fabric-1.6.2%2b26.1.2.jar",
+   "sha1": "10ab9c6c04f33706e031f0f69f5d4c2fe13373d0"
+  },
+  {
+   "nome": "gravesog-fabric-26.1.2-1.2.0.jar",
+   "url": "https://edge.forgecdn.net/files/10471/237/gravesog-fabric-26.1.2-1.2.0.jar",
+   "sha1": "d3a06e2350532e8fde034a02fad0b66eb852f83c"
+  },
+  {
+   "nome": "bettercombat-fabric-3.2.2+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8486/484/bettercombat-fabric-3.2.2%2b26.1.2.jar",
+   "sha1": "17bd91141c0329fea28bfc09d4a91592dd75375a"
+  },
+  {
+   "nome": "Explorify-v1.6.6.mod.jar",
+   "url": "https://edge.forgecdn.net/files/9509/145/Explorify-v1.6.6.mod.jar",
+   "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063"
+  },
+  {
+   "nome": "mcw-bridges-3.1.2-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar",
+   "sha1": "b86f331cab0a8bf03b2a4cd0e504100b85028390"
+  },
+  {
+   "nome": "createaddition-1.7.2.6-fly-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10454/781/createaddition-1.7.2.6-fly-mc26.1.jar",
+   "sha1": "3f9c3149981dd6cf4f3bcd5590d76fb1895acc72"
+  },
+  {
+   "nome": "cristellib-fabric-26.1.2-3.1.13.jar",
+   "url": "https://edge.forgecdn.net/files/8921/444/cristellib-fabric-26.1.2-3.1.13.jar",
+   "sha1": "3470c3d2b95735b573c51879fc55edf86f03add1"
+  },
+  {
+   "nome": "artifacts-fabric-15.1.3.jar",
+   "url": "https://edge.forgecdn.net/files/8814/236/artifacts-fabric-15.1.3.jar",
+   "sha1": "34787731f68022c862035033c3389e88e4cd25d8"
+  },
+  {
+   "nome": "BridgingMod-2.6.6+26.1.fabric-release.jar",
+   "url": "https://edge.forgecdn.net/files/7915/819/BridgingMod-2.6.6%2b26.1.fabric-release.jar",
+   "sha1": "18333a0abaff3ef193a9300688c9816116b1188c"
+  },
+  {
+   "nome": "toms_storage_fabric-26.1-2.10.3.jar",
+   "url": "https://edge.forgecdn.net/files/9196/253/toms_storage_fabric-26.1-2.10.3.jar",
+   "sha1": "abde577abe3443bd6406750cc656f911558a0407"
+  },
+  {
+   "nome": "lambdynamiclights-4.11.3-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10123/600/lambdynamiclights-4.11.3-26.1.2.jar",
+   "sha1": "f2baf4ba025e85f1ca137765e23e30269b27d8b0"
+  },
+  {
+   "nome": "runes-fabric-1.3.2+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8814/738/runes-fabric-1.3.2%2b26.1.2.jar",
+   "sha1": "c0ed37dddb2a012759335b5e6cda0df4f650b4e6"
+  },
+  {
+   "nome": "armor_model_api-fabric-1.1.2+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8929/719/armor_model_api-fabric-1.1.2%2b26.1.2.jar",
+   "sha1": "25113da138a9caee0658bc03fe79d097a402dbfe"
+  },
+  {
+   "nome": "supermartijn642configlib-1.1.8a-fabric-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9009/442/supermartijn642configlib-1.1.8a-fabric-mc26.1.jar",
+   "sha1": "79206d42b963f0a6cfa4323bf99083588303fcb1"
+  },
+  {
+   "nome": "journeymap-fabric-26.1.2-6.0.12.jar",
+   "url": "https://edge.forgecdn.net/files/10140/871/journeymap-fabric-26.1.2-6.0.12.jar",
+   "sha1": "0dca7d1d737ebaf538391a733da07ac160342a28"
+  },
+  {
+   "nome": "mezz_config-26.1.2-fabric-0.7.6.jar",
+   "url": "https://edge.forgecdn.net/files/10459/383/mezz_config-26.1.2-fabric-0.7.6.jar",
+   "sha1": "fec59aa4095455bed74181b3a0061f94cc2fd930"
+  },
+  {
+   "nome": "jei-26.1.2-fabric-29.54.0.123.jar",
+   "url": "https://edge.forgecdn.net/files/9751/896/jei-26.1.2-fabric-29.54.0.123.jar",
+   "sha1": "b125e779d8ec7bedb0e20d26e7e770fa0b2b3a46"
+  },
+  {
+   "nome": "weaponmaster-fabric-26.1.1-4.4.4.jar",
+   "url": "https://edge.forgecdn.net/files/7856/459/weaponmaster-fabric-26.1.1-4.4.4.jar",
+   "sha1": "6b8f216252a64981e1060fe7b8f851f1e52db706"
+  },
+  {
+   "nome": "iris-fabric-1.11.4+mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8868/955/iris-fabric-1.11.4%2bmc26.1.2.jar",
+   "sha1": "6a345caf8850e38dccd076f984cf02d6ec39ed83"
+  },
+  {
+   "nome": "regions-unexplored-0.7.0+beta4-fabric-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9251/785/regions-unexplored-0.7.0%2bbeta4-fabric-26.1.jar",
+   "sha1": "2816d038c432ccface7ea14811450589bcac8d48"
+  },
+  {
+   "nome": "shogi-fabric-26.1.2-26.1.2.12.jar",
+   "url": "https://edge.forgecdn.net/files/8978/485/shogi-fabric-26.1.2-26.1.2.12.jar",
+   "sha1": "8ac66af06e7cbd06f8a584624ca3c6f59734c536"
+  },
+  {
+   "nome": "geckolib-fabric-26.1.2-5.5.3.jar",
+   "url": "https://edge.forgecdn.net/files/9770/634/geckolib-fabric-26.1.2-5.5.3.jar",
+   "sha1": "9fdedaea3b8b3ffe2761b9746bc8a41df9ab0f48"
+  },
+  {
+   "nome": "ResourcefulConfig-4.0.1.jar",
+   "url": "https://edge.forgecdn.net/files/7872/555/ResourcefulConfig-4.0.1.jar",
+   "sha1": "96c6afabeec4f7c0468bb17b3c29fb1bb6aa0125"
+  },
+  {
+   "nome": "mcw-doors-1.1.5-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar",
+   "sha1": "a6a9a578b4753ae52d096c604bb1dfbe8764f543"
+  },
+  {
+   "nome": "PrickleMC-fabric-MC26.1.2-26.1.2.6.jar",
+   "url": "https://edge.forgecdn.net/files/8397/190/PrickleMC-fabric-MC26.1.2-26.1.2.6.jar",
+   "sha1": "a086f3e02625ea6d7d17eae649c09e190e3442b5"
+  },
+  {
+   "nome": "ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
+   "url": "https://edge.forgecdn.net/files/8218/664/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
+   "sha1": "82e4deaa210b75d3b51a268769ad24cc85796235"
+  },
+  {
+   "nome": "visuality-0.7.13+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/7821/714/visuality-0.7.13%2b26.1.jar",
+   "sha1": "ff350d5d1253285f9a19f05f8e44d2403215b61d"
+  },
+  {
+   "nome": "shatterlib-fabric-0.7.0.2-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10054/107/shatterlib-fabric-0.7.0.2-26.1.2.jar",
+   "sha1": "c494ea73b603a50578f334d15703731a88b2059b"
+  },
+  {
+   "nome": "puzzleslib-v26.1.16-mc26.1.x+fabric.jar",
+   "url": "https://edge.forgecdn.net/files/9129/961/puzzleslib-v26.1.16-mc26.1.x%2bfabric.jar",
+   "sha1": "f0c40b38e955c5b077092fe7617ee3c76b78c1cb"
+  },
+  {
+   "nome": "lithostitched-1.8.1-fabric-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9170/253/lithostitched-1.8.1-fabric-26.1.jar",
+   "sha1": "70e7e5c89315a7e30bb7c05b3a5d9f093deb635a"
+  },
+  {
+   "nome": "trinkets-4.0.1+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/8978/730/trinkets-4.0.1%2b26.1.jar",
+   "sha1": "2070dd270aeac5c8f99150bfe7085acdd0603a12"
+  },
+  {
+   "nome": "variantsandventures-fabric-1.0.31-mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10323/43/variantsandventures-fabric-1.0.31-mc26.1.2.jar",
+   "sha1": "33fed1171363f151465331d8e0c87038214e8ff2"
+  },
+  {
+   "nome": "TerraBlender-fabric-26.1.2-26.1.2.0.3.jar",
+   "url": "https://edge.forgecdn.net/files/8384/530/TerraBlender-fabric-26.1.2-26.1.2.0.3.jar",
+   "sha1": "aff153643fd4b18e842e64429e20bcc459e9aab9"
+  },
+  {
+   "nome": "waystones-fabric-26.1.2-26.1.2.19.jar",
+   "url": "https://edge.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar",
+   "sha1": "5517b6347ce8da8bc34599caef9100295f252438"
+  },
+  {
+   "nome": "spell_engine-fabric-1.10.9+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9011/856/spell_engine-fabric-1.10.9%2b26.1.2.jar",
+   "sha1": "13c4c0a07293ea44abbb232281d1978744244293"
+  },
+  {
+   "nome": "khazodacore-fabric-1.2.1-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10579/426/khazodacore-fabric-1.2.1-26.1.jar",
+   "sha1": "a5e653cd386c77df12d7283d2a43d1da4e30f891"
+  },
+  {
+   "nome": "balm-fabric-26.1.2-26.1.2.16.jar",
+   "url": "https://edge.forgecdn.net/files/10032/236/balm-fabric-26.1.2-26.1.2.16.jar",
+   "sha1": "a927a1cad27bdf39753fb1f470235800d0fba393"
+  },
+  {
+   "nome": "PlayerAnimationLibMerged-1.2.10-mc.26.1.jar",
+   "url": "",
+   "sha1": "52eb58c69116c22fbc97205d2e4fdafb46cae19b"
+  },
+  {
+   "nome": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+   "url": "https://edge.forgecdn.net/files/10171/268/MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+   "sha1": "f4e15bade06a4fb9c34c6a839b2c8da2abeca185"
+  },
+  {
+   "nome": "supplementaries-26.1.2-4.0.4-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar",
+   "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7"
+  },
+  {
+   "nome": "create-fly-26.1.2-6.0.9-4.jar",
+   "url": "https://edge.forgecdn.net/files/8250/336/create-fly-26.1.2-6.0.9-4.jar",
+   "sha1": "7a60216e4deb604a1205a4a62b6f75bc5dc37adb"
+  },
+  {
+   "nome": "[fabric]ctov-26-4.0.0.jar",
+   "url": "https://edge.forgecdn.net/files/8547/428/%5bfabric%5dctov-26-4.0.0.jar",
+   "sha1": "f9feadacc0aecbc8d607f0cf948064959d08373d"
+  },
+  {
+   "nome": "notenoughanimations-fabric-1.12.8-mc26.1.jar",
+   "url": "",
+   "sha1": "1b2a5675d2674897b637e5980a481564efd5d5ac"
+  },
+  {
+   "nome": "skywyrms-2.0.9-fabric-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10438/515/skywyrms-2.0.9-fabric-26.1.2.jar",
+   "sha1": "ce3ab53641b3433cb9013832918f6ba3d6e4743c"
+  },
+  {
+   "nome": "alexsmobsfabric-26.1-1.3.0.jar",
+   "url": "https://edge.forgecdn.net/files/10511/554/alexsmobsfabric-26.1-1.3.0.jar",
+   "sha1": "7f14265b9868d9481fb23841959d568c9da78cce"
+  },
+  {
+   "nome": "cozys-improved-cats-2.3-fabric-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9876/495/cozys-improved-cats-2.3-fabric-26.1.2.jar",
+   "sha1": "93512284bdf73a0bf76218976f94f2aa4d0e3277"
+  },
+  {
+   "nome": "CreateDeco-2.1.3.4-fly-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10454/788/CreateDeco-2.1.3.4-fly-mc26.1.jar",
+   "sha1": "3346726cae0f3f6b1ce5b46570301ddf574d5e56"
+  },
+  {
+   "nome": "puffish_skills-0.19.2-26.1-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/9101/395/puffish_skills-0.19.2-26.1-fabric.jar",
+   "sha1": "f584beb228a7aab7527400fdbecb336395d7a706"
+  },
+  {
+   "nome": "GlitchCore-fabric-26.1.2-26.1.2.0.2.jar",
+   "url": "https://edge.forgecdn.net/files/8109/769/GlitchCore-fabric-26.1.2-26.1.2.0.2.jar",
+   "sha1": "95df0cc986d83334ea52c067ef07cd67306fd86a"
+  },
+  {
+   "nome": "bundle-api-fabric-3.0.0+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8813/806/bundle-api-fabric-3.0.0%2b26.1.2.jar",
+   "sha1": "f5d09fc8be3013b468c7dddbb97806ab396a1a90"
+  },
+  {
+   "nome": "appleskin-fabric-mc26.1.2-3.0.10.jar",
+   "url": "https://edge.forgecdn.net/files/8254/965/appleskin-fabric-mc26.1.2-3.0.10.jar",
+   "sha1": "8100276373646b6740bf20be59e9d8ed7ba24579"
+  },
+  {
+   "nome": "AttributeFix-fabric-MC26.1.2-26.1.2.3.jar",
+   "url": "https://edge.forgecdn.net/files/8383/509/AttributeFix-fabric-MC26.1.2-26.1.2.3.jar",
+   "sha1": "4f2789d6aefada4dfc48438e41f45fc06aa24076"
+  },
+  {
+   "nome": "sodium-fabric-0.9.2+mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8859/589/sodium-fabric-0.9.2%2bmc26.1.2.jar",
+   "sha1": "d107b02081262e243e80559192a2de86007155d6"
+  },
+  {
+   "nome": "continuity-3.0.1-beta.2+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/7901/855/continuity-3.0.1-beta.2%2b26.1.jar",
+   "sha1": "be4bf927bbb84f0f57783aea8c6624890680b4d2"
+  },
+  {
+   "nome": "skinlayers3d-fabric-1.12.0-mc26.1.jar",
+   "url": "",
+   "sha1": "495b4ede6f07e5a97eaf50ecd11fb4307bde53f1"
+  },
+  {
+   "nome": "cullleaves-fabric-4.1.2+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/7830/404/cullleaves-fabric-4.1.2%2b26.1.jar",
+   "sha1": "02fc6f553350be9a87b6c91bb4f72bbcc669b5b1"
+  },
+  {
+   "nome": "lithium-fabric-0.24.7+mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8533/267/lithium-fabric-0.24.7%2bmc26.1.2.jar",
+   "sha1": "7959f418969ee8bfe50c0f21f352ed08b382f133"
+  },
+  {
+   "nome": "mcw-lights-1.1.5-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7817/813/mcw-lights-1.1.5-mc26.1fabric.jar",
+   "sha1": "679476773db96d2800dece8a40df4cd173c5fcb7"
+  },
+  {
+   "nome": "structure_pool_api-fabric-1.3.0+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8814/706/structure_pool_api-fabric-1.3.0%2b26.1.2.jar",
+   "sha1": "ee1422370115bf95e188f257de39729137a1aa6b"
+  },
+  {
+   "nome": "hangglider-v26.1.2-mc26.1.x+fabric.jar",
+   "url": "https://edge.forgecdn.net/files/8982/541/hangglider-v26.1.2-mc26.1.x%2bfabric.jar",
+   "sha1": "310c771d9b3e71c2748953a30b9e55b92c6f83dd"
+  },
+  {
+   "nome": "basicweapons-fabric-2.4.2+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9031/494/basicweapons-fabric-2.4.2%2b26.1.jar",
+   "sha1": "e7e2a962fc732f961008c0ffc8236224444d2bc3"
+  },
+  {
+   "nome": "FarmersDelight-26.1-3.6.32-refabricated.jar",
+   "url": "https://edge.forgecdn.net/files/10367/213/FarmersDelight-26.1-3.6.32-refabricated.jar",
+   "sha1": "19c999f7f1ba8b9a980787235c84521d3a39f6da"
+  },
+  {
+   "nome": "betterarcheology-fabric-26.1.2-1.3.9.jar",
+   "url": "https://edge.forgecdn.net/files/9099/958/betterarcheology-fabric-26.1.2-1.3.9.jar",
+   "sha1": "74d78f34a547d40fe83543b695cb6f7e3fc6080c"
+  },
+  {
+   "nome": "supermartijn642corelib-1.1.29-fabric-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10414/212/supermartijn642corelib-1.1.29-fabric-mc26.1.jar",
+   "sha1": "bf81098e3b52cfa40e418bf20ec80f901f30f68e"
+  },
+  {
+   "nome": "t_and_t-fabric-neoforge-1.13.11.jar",
+   "url": "https://edge.forgecdn.net/files/7886/369/t_and_t-fabric-neoforge-1.13.11.jar",
+   "sha1": "4cd47ac4de700ff8dc4d5c0cbfe9d2bf1535a92a"
+  },
+  {
+   "nome": "Structory_26.2_v1.3.7.jar",
+   "url": "",
+   "sha1": "8a9a1a1b3f74398310420b6fbe2c26ef142bed42"
+  },
+  {
+   "nome": "citadelfabric-26.1-1.3.0.jar",
+   "url": "https://edge.forgecdn.net/files/10511/339/citadelfabric-26.1-1.3.0.jar",
+   "sha1": "fe273c9718f93eaac32cbe5f7ff139042f74c77f"
+  },
+  {
+   "nome": "friendsandfoes-fabric-5.0.9-mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10449/472/friendsandfoes-fabric-5.0.9-mc26.1.2.jar",
+   "sha1": "cd34e77d4bad31ee8dcc2252498fde17b96404e0"
+  },
+  {
+   "nome": "twilightforest-fabric-26.1.2-4.9.855.jar",
+   "url": "https://edge.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+   "sha1": "c52c25f034f5e89800203b72dccb9787dce605fa"
+  },
+  {
+   "nome": "iceandfire-fabric-2.1.13-beta.20-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10648/621/iceandfire-fabric-2.1.13-beta.20-26.1.2.jar",
+   "sha1": "9aa82d4bd9d50ea6383393577b443b1d26b8c45f"
+  },
+  {
+   "nome": "architectury-fabric-20.2.21.jar",
+   "url": "https://edge.forgecdn.net/files/10583/310/architectury-fabric-20.2.21.jar",
+   "sha1": "19896b6abfe6e94e0308f02c9f398a5456fa2c60"
+  },
+  {
+   "nome": "world-bosses-fabric-26.1.2-2.1.0.jar",
+   "url": "https://edge.forgecdn.net/files/9984/317/world-bosses-fabric-26.1.2-2.1.0.jar",
+   "sha1": "0020a3e334e33d05f7533a63ee8ca90faae12218"
+  },
+  {
+   "nome": "Rampart-fabric-1.1.0-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9390/462/Rampart-fabric-1.1.0-26.1.2.jar",
+   "sha1": "192a3da090c39424ac3b9f0c2833d801b56185df"
+  },
+  {
+   "nome": "BetterAdvancements-Fabric-26.1.2-0.6.0.76.jar",
+   "url": "https://edge.forgecdn.net/files/8569/735/BetterAdvancements-Fabric-26.1.2-0.6.0.76.jar",
+   "sha1": "a0b4b903924b4e2008a162911fb64890e89cf8c2"
+  },
+  {
+   "nome": "EnchantmentDescriptions-fabric-MC26.1.2-26.1.2.6.jar",
+   "url": "https://edge.forgecdn.net/files/8692/949/EnchantmentDescriptions-fabric-MC26.1.2-26.1.2.6.jar",
+   "sha1": "677ca7c0e21de97e506110583b64af0caf1aceb3"
+  },
+  {
+   "nome": "sound-physics-remastered-fabric-1.5.5-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10138/962/sound-physics-remastered-fabric-1.5.5-26.1.2.jar",
+   "sha1": "d47b768db41773a5f9d495862b10a6b09cbd52bf"
+  },
+  {
+   "nome": "fabric-api-0.155.5-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10272/765/fabric-api-0.155.5-26.1.2.jar",
+   "sha1": "c4ff5bd0bd135074b5618cb3845f0f3c6e94bd86"
+  },
+  {
+   "nome": "inventoryessentials-fabric-26.1.2-26.1.2.8.jar",
+   "url": "https://edge.forgecdn.net/files/10034/49/inventoryessentials-fabric-26.1.2-26.1.2.8.jar",
+   "sha1": "8d152e8b3ce989c16a936b6bd598909a2583973c"
+  },
+  {
+   "nome": "cloth-config-26.1.170.jar",
+   "url": "https://edge.forgecdn.net/files/10271/457/cloth-config-26.1.170.jar",
+   "sha1": "f04f0a97211de24f9a56ab75398d6f17263d2fa9"
+  },
+  {
+   "nome": "yet_another_config_lib_v3-3.9.12-26.1-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10154/152/yet_another_config_lib_v3-3.9.12-26.1-fabric.jar",
+   "sha1": "a70a729ca776269211d5c3106d6721d0f629f8ed"
+  },
+  {
+   "nome": "fallingleaves-2.0.9-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10187/791/fallingleaves-2.0.9-26.1.jar",
+   "sha1": "5d914de3571b12594104abd5739967e63b22ec65"
+  },
+  {
+   "nome": "spark-1.10.199-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10143/612/spark-1.10.199-fabric.jar",
+   "sha1": "2c95e04736646da11e6283335e1272a4e63507c9"
+  },
+  {
+   "nome": "moonlight-26.1.2-4.4.7-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10427/970/moonlight-26.1.2-4.4.7-fabric.jar",
+   "sha1": "e81c89da3ac7820516d23c109655e72285e1934c"
+  },
+  {
+   "nome": "BiomesOPlenty-fabric-26.1.2-26.1.2.0.16.jar",
+   "url": "https://edge.forgecdn.net/files/8203/355/BiomesOPlenty-fabric-26.1.2-26.1.2.0.16.jar",
+   "sha1": "c3a31a9a9593da99cc673754e7b78baf5d608666"
+  },
+  {
+   "nome": "Steam_Rails-1.7.4-fly-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10454/772/Steam_Rails-1.7.4-fly-mc26.1.jar",
+   "sha1": "7d95512e25088304f274ebb1b1b3961a735e8ac4"
+  },
+  {
+   "nome": "Copycats-CreateFly-26.1-v1.25.jar",
+   "url": "https://edge.forgecdn.net/files/10633/651/Copycats-CreateFly-26.1-v1.25.jar",
+   "sha1": "bd1861dccdc5b5f2c2b694314fcf0a84fec8d843"
+  }
+ ]
+}

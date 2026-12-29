@@ -1,0 +1,17 @@
+{
+	"gorgon_temple": {
+		"salt": 76489509,
+		"separation": 12,
+		"spacing": 32
+	},
+	"graveyard": {
+		"salt": 44712661,
+		"separation": 8,
+		"spacing": 28
+	},
+	"mausoleum": {
+		"salt": 14200531,
+		"separation": 12,
+		"spacing": 32
+	}
+}
