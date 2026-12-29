@@ -1,6 +1,6 @@
 {
- "versao": "2.12.0",
- "novidade": "Mago: Alt e scroll, Grimorio com 7 magias, escudo em amigo e bicho",
+ "versao": "2.13.0",
+ "novidade": "Guia do Vale: digite /tutorial. Camera do dragao se afasta sozinha.",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.12.0.jar",
-   "sha256": "7a013abff0820fec2834caf1c6db2be9310f3cf2c531b47b14666d34131cefb8"
+   "caminho": "mods/arvore-de-classes-2.13.0.jar",
+   "sha256": "7ddf929eb08596098109958606fe18d2728a41ec2cb12ffe4378cbe696e2fbdb"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
