@@ -1,6 +1,6 @@
 {
- "versao": "2.15.0",
- "novidade": "Servos e almas refeitos, raça e classe ao nascer, equilíbrio de dano e muitas correções",
+ "versao": "2.15.1",
+ "novidade": "Mana equilibrada nas três classes de magia, servos ferem a Hidra e nada mais sobreposto na tela",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.15.0.jar",
-   "sha256": "4058910b428f7d002c7fa2d557c26cbcdb5904b09c97dea15db19d7bc9f543e5"
+   "caminho": "mods/arvore-de-classes-2.15.1.jar",
+   "sha256": "10b5332e57e74414c2c0885b32a6dae1a40161c37ed10bdfee6d1a479d4640de"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
