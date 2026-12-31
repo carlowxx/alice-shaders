@@ -163,7 +163,7 @@
 	#Range: 1.0 ~ 10000.0
 	"Cyclops Bite Strength" = 20.0
 	#Whether or not cyclops can break logs or leaves in their way
-	"Cyclops Griefing" = true
+	"Cyclops Griefing" = false
 
 [Mobs.Sirens]
 	#Maximum siren health (Minecraft limits max health to 1024: higher values need a mod that raises the limit, e.g. AttributeFix)
@@ -316,7 +316,7 @@
 	#Range: 1 ~ 10000
 	"Spawn Sea Serpent Chance" = 250
 	#Whether or not sea serpents can break weak blocks in their way
-	"Sea Serpent Griefing" = true
+	"Sea Serpent Griefing" = false
 	#Default sea serpent health, this is scaled to the sea serpent's particular size (Minecraft limits max health to 1024: higher values need a mod that raises the limit, e.g. AttributeFix)
 	#Range: 1.0 ~ 10000.0
 	"Sea Serpent Base Health" = 20.0

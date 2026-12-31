@@ -1,6 +1,6 @@
 {
- "versao": "2.19.0",
- "novidade": "Chefes mais difíceis e classes equilibradas por luta simulada. Espólio de chefe com escolha para a sua classe. Dez encantamentos novos.",
+ "versao": "2.20.0",
+ "novidade": "Caçador de Recompensa: cartaz, recado, luta como gente, e o Diário do Lacre",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.19.0.jar",
-   "sha256": "305d317150343e8450afc39aefd7c8c2bd44a3dee1b3047d9adf70fd9a76fadf"
+   "caminho": "mods/arvore-de-classes-2.20.0.jar",
+   "sha256": "3ea1f73f814eb82314a763b39c548070c1df8b0006f95e0848172d3e63f885e9"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
@@ -77,7 +77,7 @@
   },
   {
    "caminho": "config/iceandfire-common.toml",
-   "sha256": "93d3482fd6abc8d9b337c42b9d4a4eb9fb9deca1cc48321561abe19532aef9b6"
+   "sha256": "8ceb843098ddd2d65b75c5ce42ebd459327136bcee81dfbb54da44b3884b8267"
   },
   {
    "caminho": "config/inventoryessentials-common.toml",
