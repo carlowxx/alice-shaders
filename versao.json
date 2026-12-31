@@ -1,6 +1,6 @@
 {
- "versao": "2.20.0",
- "novidade": "Caçador de Recompensa: cartaz, recado, luta como gente, e o Diário do Lacre",
+ "versao": "2.21.0",
+ "novidade": "Os bichos do Vale: Lobo de Geada, Cervo, Mariposa-lua, Mineiro, Coveiro e Corvos",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.20.0.jar",
-   "sha256": "3ea1f73f814eb82314a763b39c548070c1df8b0006f95e0848172d3e63f885e9"
+   "caminho": "mods/arvore-de-classes-2.21.0.jar",
+   "sha256": "f397917dd903701d0ff432c3e24c9fe94c86ccf3606741be093f47e816190e14"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
