@@ -1,6 +1,6 @@
 {
- "versao": "2.23.0",
- "novidade": "Espantalho, Mascarado, Lenhador Oco e Apicultor",
+ "versao": "2.24.0",
+ "novidade": "O Insone, Cérbero e as relíquias dos dois",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.23.0.jar",
-   "sha256": "137ee1a679ba9f872a56ae9c274aabee41026dae69efe67ed8056ca10b745cb3"
+   "caminho": "mods/arvore-de-classes-2.24.0.jar",
+   "sha256": "a39f6904102f9f70aef61e09070705acd591504211a47c102b0adc663ab1c351"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
