@@ -1,6 +1,6 @@
 {
- "versao": "2.16.0",
- "novidade": "As 11 raças novas agora têm corpo próprio: cauda de Naga, cavalo de Centauro, asas, chifres e mais",
+ "versao": "2.17.0",
+ "novidade": "Dragões híbridos: o filhote mistura escamas, chifres e poderes dos dois pais",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.16.0.jar",
-   "sha256": "69493a46dbfd9d5bcfe93d9359f7d48f567a0139c883f6eec4e5f5cefb8fed87"
+   "caminho": "mods/arvore-de-classes-2.17.0.jar",
+   "sha256": "66f652a15ef0ed5a83c8ea64a9605a90f709991975c193af10baaa384104637f"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
