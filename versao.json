@@ -1,6 +1,6 @@
 {
- "versao": "2.22.0",
- "novidade": "Necromante só com alma, sangue quando ela acaba, e Frascos de Almas",
+ "versao": "2.23.0",
+ "novidade": "Espantalho, Mascarado, Lenhador Oco e Apicultor",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.22.0.jar",
-   "sha256": "a8ffd00188f09d4fd32ddc0c142bac03b2eb06279005de202d6cca8c5bd664c0"
+   "caminho": "mods/arvore-de-classes-2.23.0.jar",
+   "sha256": "137ee1a679ba9f872a56ae9c274aabee41026dae69efe67ed8056ca10b745cb3"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
