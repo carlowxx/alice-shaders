@@ -1,6 +1,6 @@
 {
- "versao": "2.18.1",
- "novidade": "Dragões mais leves para o PC, com a mesma imagem, e as mesas de vidro consertadas.",
+ "versao": "2.19.0",
+ "novidade": "Chefes mais difíceis e classes equilibradas por luta simulada. Espólio de chefe com escolha para a sua classe. Dez encantamentos novos.",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.18.1.jar",
-   "sha256": "f7157cbaab0fa4ee04378e0dcc2af378c7a7bb751c07f42577865df5e0ae3545"
+   "caminho": "mods/arvore-de-classes-2.19.0.jar",
+   "sha256": "305d317150343e8450afc39aefd7c8c2bd44a3dee1b3047d9adf70fd9a76fadf"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
