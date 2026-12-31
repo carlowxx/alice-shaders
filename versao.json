@@ -1,6 +1,6 @@
 {
- "versao": "2.15.2",
- "novidade": "Necromante mais justo no começo, Nephilim e Kitsune equilibrados",
+ "versao": "2.16.0",
+ "novidade": "As 11 raças novas agora têm corpo próprio: cauda de Naga, cavalo de Centauro, asas, chifres e mais",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.15.2.jar",
-   "sha256": "f6c3a002d185942da01a05b85f4b8de57d1972a915a9e18e86cdc3e54b34ff84"
+   "caminho": "mods/arvore-de-classes-2.16.0.jar",
+   "sha256": "69493a46dbfd9d5bcfe93d9359f7d48f567a0139c883f6eec4e5f5cefb8fed87"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
