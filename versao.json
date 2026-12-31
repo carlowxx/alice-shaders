@@ -1,6 +1,6 @@
 {
- "versao": "2.15.1",
- "novidade": "Mana equilibrada nas três classes de magia, servos ferem a Hidra e nada mais sobreposto na tela",
+ "versao": "2.15.2",
+ "novidade": "Necromante mais justo no começo, Nephilim e Kitsune equilibrados",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.15.1.jar",
-   "sha256": "10b5332e57e74414c2c0885b32a6dae1a40161c37ed10bdfee6d1a479d4640de"
+   "caminho": "mods/arvore-de-classes-2.15.2.jar",
+   "sha256": "f6c3a002d185942da01a05b85f4b8de57d1972a915a9e18e86cdc3e54b34ff84"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
