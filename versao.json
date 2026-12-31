@@ -1,6 +1,6 @@
 {
- "versao": "2.17.0",
- "novidade": "Dragões híbridos: o filhote mistura escamas, chifres e poderes dos dois pais",
+ "versao": "2.18.0",
+ "novidade": "Pedra do Lar: proteja sua casa, escolha quem entra e ponha cadeado nos baús",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.17.0.jar",
-   "sha256": "66f652a15ef0ed5a83c8ea64a9605a90f709991975c193af10baaa384104637f"
+   "caminho": "mods/arvore-de-classes-2.18.0.jar",
+   "sha256": "4e09cd3982f70348e003eeb8119b4f845c9234dc0184d0cd7e70928e976382b2"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
