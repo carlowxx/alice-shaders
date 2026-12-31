@@ -1,6 +1,6 @@
 {
- "versao": "2.21.0",
- "novidade": "Os bichos do Vale: Lobo de Geada, Cervo, Mariposa-lua, Mineiro, Coveiro e Corvos",
+ "versao": "2.22.0",
+ "novidade": "Necromante só com alma, sangue quando ela acaba, e Frascos de Almas",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.21.0.jar",
-   "sha256": "f397917dd903701d0ff432c3e24c9fe94c86ccf3606741be093f47e816190e14"
+   "caminho": "mods/arvore-de-classes-2.22.0.jar",
+   "sha256": "a8ffd00188f09d4fd32ddc0c142bac03b2eb06279005de202d6cca8c5bd664c0"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
