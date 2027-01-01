@@ -1,6 +1,6 @@
 {
- "versao": "2.24.0",
- "novidade": "O Insone, Cérbero e as relíquias dos dois",
+ "versao": "2.25.0",
+ "novidade": "Mercado clandestino e ajudantes, oito lugares novos, capitulo Quem paga a conta e o chefe final: O Cavaleiro que Dorme",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.24.0.jar",
-   "sha256": "a39f6904102f9f70aef61e09070705acd591504211a47c102b0adc663ab1c351"
+   "caminho": "mods/arvore-de-classes-2.25.0.jar",
+   "sha256": "9b9d551e09c3227f6773ee77d8dc08cb654794b3cae37163523eed9764de7fdb"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
