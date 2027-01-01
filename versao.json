@@ -1,6 +1,6 @@
 {
- "versao": "2.27.1",
- "novidade": "Equilíbrio: o Kraken ficou mais justo para quem luta de longe e mais duro para quem luta colado. Druida Elfo e Druida Fada ganham metade do bônus de mana.",
+ "versao": "2.28.0",
+ "novidade": "Skins de raça, Elfo e Ogro novos, atalhos na tela, missões com os nossos chefes, /lugares, Harpia que voa, foice de verdade e lobo mais forte",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.27.1.jar",
-   "sha256": "a40a2c1e5b0db78e0dff4f21217cd0e933edd91db332477a56d206e2ba510176"
+   "caminho": "mods/arvore-de-classes-2.28.0.jar",
+   "sha256": "2e54ae29fd439edc71feee00e203eeb3174b07174ec8e5521aa379470ec5cfcc"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
@@ -1450,19 +1450,34 @@
  ],
  "externos": [
   {
-   "nome": "basicweapons-fabric-2.4.2+26.1.jar",
-   "url": "https://edge.forgecdn.net/files/9031/494/basicweapons-fabric-2.4.2%2b26.1.jar",
-   "sha1": "e7e2a962fc732f961008c0ffc8236224444d2bc3"
+   "nome": "packedup-1.1.3-fabric-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10361/73/packedup-1.1.3-fabric-mc26.1.jar",
+   "sha1": "3aec363bca8e613a8298360e633d8f3ed2c71afc"
   },
   {
-   "nome": "supermartijn642configlib-1.1.8a-fabric-mc26.1.jar",
-   "url": "https://edge.forgecdn.net/files/9009/442/supermartijn642configlib-1.1.8a-fabric-mc26.1.jar",
-   "sha1": "79206d42b963f0a6cfa4323bf99083588303fcb1"
+   "nome": "FallingTree-26.1.2-25.jar",
+   "url": "https://edge.forgecdn.net/files/9264/745/FallingTree-26.1.2-25.jar",
+   "sha1": "3ab1430e1381249b868189081649fecd02b40afa"
   },
   {
-   "nome": "world-bosses-fabric-26.1.2-2.1.0.jar",
-   "url": "https://edge.forgecdn.net/files/9984/317/world-bosses-fabric-26.1.2-2.1.0.jar",
-   "sha1": "0020a3e334e33d05f7533a63ee8ca90faae12218"
+   "nome": "wizards-fabric-3.1.3.002+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9011/613/wizards-fabric-3.1.3.002%2b26.1.2.jar",
+   "sha1": "07d0e5d40766b4b42d4e8b0adbc5af6199e0ddd7"
+  },
+  {
+   "nome": "EmeraldEquipment-2.0.0-Fabric-26.1.2.jar",
+   "url": "",
+   "sha1": "0d34551911fefbd9833fa6632a030a4588a26d07"
+  },
+  {
+   "nome": "ogcore-fabric-26.1.2-1.5.0.jar",
+   "url": "https://edge.forgecdn.net/files/10340/449/ogcore-fabric-26.1.2-1.5.0.jar",
+   "sha1": "d81392636d9f215168c6e04c1338ff92af685b25"
+  },
+  {
+   "nome": "trashslot-fabric-26.1.2-26.1.2.5.jar",
+   "url": "https://edge.forgecdn.net/files/9406/266/trashslot-fabric-26.1.2-26.1.2.5.jar",
+   "sha1": "1fc27d51864d9b925508dd22a2482c3f9143378c"
   },
   {
    "nome": "combat_roll-fabric-3.0.1+26.1.2.jar",
@@ -1470,34 +1485,59 @@
    "sha1": "83249b18da5e540dad13640f3e36ef1818392890"
   },
   {
-   "nome": "cookingforblockheads-fabric-26.1.2-26.1.2.8.jar",
-   "url": "https://edge.forgecdn.net/files/10031/592/cookingforblockheads-fabric-26.1.2-26.1.2.8.jar",
-   "sha1": "da94b2fb7c8e71c0f766a9abee69782869b86155"
+   "nome": "spell_power-fabric-1.6.2+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8868/333/spell_power-fabric-1.6.2%2b26.1.2.jar",
+   "sha1": "10ab9c6c04f33706e031f0f69f5d4c2fe13373d0"
   },
   {
-   "nome": "regions-unexplored-0.7.0+beta4-fabric-26.1.jar",
-   "url": "https://edge.forgecdn.net/files/9251/785/regions-unexplored-0.7.0%2bbeta4-fabric-26.1.jar",
-   "sha1": "2816d038c432ccface7ea14811450589bcac8d48"
+   "nome": "gravesog-fabric-26.1.2-1.2.0.jar",
+   "url": "https://edge.forgecdn.net/files/10471/237/gravesog-fabric-26.1.2-1.2.0.jar",
+   "sha1": "d3a06e2350532e8fde034a02fad0b66eb852f83c"
   },
   {
-   "nome": "hangglider-v26.1.2-mc26.1.x+fabric.jar",
-   "url": "https://edge.forgecdn.net/files/8982/541/hangglider-v26.1.2-mc26.1.x%2bfabric.jar",
-   "sha1": "310c771d9b3e71c2748953a30b9e55b92c6f83dd"
+   "nome": "bettercombat-fabric-3.2.2+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8486/484/bettercombat-fabric-3.2.2%2b26.1.2.jar",
+   "sha1": "17bd91141c0329fea28bfc09d4a91592dd75375a"
   },
   {
-   "nome": "t_and_t-fabric-neoforge-1.13.11.jar",
-   "url": "https://edge.forgecdn.net/files/7886/369/t_and_t-fabric-neoforge-1.13.11.jar",
-   "sha1": "4cd47ac4de700ff8dc4d5c0cbfe9d2bf1535a92a"
+   "nome": "Explorify-v1.6.6.mod.jar",
+   "url": "https://edge.forgecdn.net/files/9509/145/Explorify-v1.6.6.mod.jar",
+   "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063"
   },
   {
-   "nome": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
-   "url": "https://edge.forgecdn.net/files/10171/268/MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
-   "sha1": "f4e15bade06a4fb9c34c6a839b2c8da2abeca185"
+   "nome": "mcw-bridges-3.1.2-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar",
+   "sha1": "b86f331cab0a8bf03b2a4cd0e504100b85028390"
   },
   {
-   "nome": "mcw-furniture-3.4.2-mc26.1fabric.jar",
-   "url": "https://edge.forgecdn.net/files/7925/139/mcw-furniture-3.4.2-mc26.1fabric.jar",
-   "sha1": "576588f74667d00eb5735079967ed02894717cd6"
+   "nome": "createaddition-1.7.2.6-fly-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10454/781/createaddition-1.7.2.6-fly-mc26.1.jar",
+   "sha1": "3f9c3149981dd6cf4f3bcd5590d76fb1895acc72"
+  },
+  {
+   "nome": "cristellib-fabric-26.1.2-3.1.13.jar",
+   "url": "https://edge.forgecdn.net/files/8921/444/cristellib-fabric-26.1.2-3.1.13.jar",
+   "sha1": "3470c3d2b95735b573c51879fc55edf86f03add1"
+  },
+  {
+   "nome": "artifacts-fabric-15.1.3.jar",
+   "url": "https://edge.forgecdn.net/files/8814/236/artifacts-fabric-15.1.3.jar",
+   "sha1": "34787731f68022c862035033c3389e88e4cd25d8"
+  },
+  {
+   "nome": "BridgingMod-2.6.6+26.1.fabric-release.jar",
+   "url": "https://edge.forgecdn.net/files/7915/819/BridgingMod-2.6.6%2b26.1.fabric-release.jar",
+   "sha1": "18333a0abaff3ef193a9300688c9816116b1188c"
+  },
+  {
+   "nome": "toms_storage_fabric-26.1-2.10.3.jar",
+   "url": "https://edge.forgecdn.net/files/9196/253/toms_storage_fabric-26.1-2.10.3.jar",
+   "sha1": "abde577abe3443bd6406750cc656f911558a0407"
+  },
+  {
+   "nome": "lambdynamiclights-4.11.3-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10123/600/lambdynamiclights-4.11.3-26.1.2.jar",
+   "sha1": "f2baf4ba025e85f1ca137765e23e30269b27d8b0"
   },
   {
    "nome": "runes-fabric-1.3.2+26.1.2.jar",
@@ -1510,269 +1550,14 @@
    "sha1": "25113da138a9caee0658bc03fe79d097a402dbfe"
   },
   {
-   "nome": "cozys-improved-cats-2.3-fabric-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/9876/495/cozys-improved-cats-2.3-fabric-26.1.2.jar",
-   "sha1": "93512284bdf73a0bf76218976f94f2aa4d0e3277"
+   "nome": "supermartijn642configlib-1.1.8a-fabric-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9009/442/supermartijn642configlib-1.1.8a-fabric-mc26.1.jar",
+   "sha1": "79206d42b963f0a6cfa4323bf99083588303fcb1"
   },
   {
-   "nome": "TerraBlender-fabric-26.1.2-26.1.2.0.3.jar",
-   "url": "https://edge.forgecdn.net/files/8384/530/TerraBlender-fabric-26.1.2-26.1.2.0.3.jar",
-   "sha1": "aff153643fd4b18e842e64429e20bcc459e9aab9"
-  },
-  {
-   "nome": "fallingleaves-2.0.9-26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10187/791/fallingleaves-2.0.9-26.1.jar",
-   "sha1": "5d914de3571b12594104abd5739967e63b22ec65"
-  },
-  {
-   "nome": "lithostitched-1.8.1-fabric-26.1.jar",
-   "url": "https://edge.forgecdn.net/files/9170/253/lithostitched-1.8.1-fabric-26.1.jar",
-   "sha1": "70e7e5c89315a7e30bb7c05b3a5d9f093deb635a"
-  },
-  {
-   "nome": "visuality-0.7.13+26.1.jar",
-   "url": "https://edge.forgecdn.net/files/7821/714/visuality-0.7.13%2b26.1.jar",
-   "sha1": "ff350d5d1253285f9a19f05f8e44d2403215b61d"
-  },
-  {
-   "nome": "BridgingMod-2.6.6+26.1.fabric-release.jar",
-   "url": "https://edge.forgecdn.net/files/7915/819/BridgingMod-2.6.6%2b26.1.fabric-release.jar",
-   "sha1": "18333a0abaff3ef193a9300688c9816116b1188c"
-  },
-  {
-   "nome": "packedup-1.1.3-fabric-mc26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10361/73/packedup-1.1.3-fabric-mc26.1.jar",
-   "sha1": "3aec363bca8e613a8298360e633d8f3ed2c71afc"
-  },
-  {
-   "nome": "friendsandfoes-fabric-5.0.9-mc26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10449/472/friendsandfoes-fabric-5.0.9-mc26.1.2.jar",
-   "sha1": "cd34e77d4bad31ee8dcc2252498fde17b96404e0"
-  },
-  {
-   "nome": "betterarcheology-fabric-26.1.2-1.3.9.jar",
-   "url": "https://edge.forgecdn.net/files/9099/958/betterarcheology-fabric-26.1.2-1.3.9.jar",
-   "sha1": "74d78f34a547d40fe83543b695cb6f7e3fc6080c"
-  },
-  {
-   "nome": "createaddition-1.7.2.6-fly-mc26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10454/781/createaddition-1.7.2.6-fly-mc26.1.jar",
-   "sha1": "3f9c3149981dd6cf4f3bcd5590d76fb1895acc72"
-  },
-  {
-   "nome": "iris-fabric-1.11.4+mc26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8868/955/iris-fabric-1.11.4%2bmc26.1.2.jar",
-   "sha1": "6a345caf8850e38dccd076f984cf02d6ec39ed83"
-  },
-  {
-   "nome": "trinkets-4.0.1+26.1.jar",
-   "url": "https://edge.forgecdn.net/files/8978/730/trinkets-4.0.1%2b26.1.jar",
-   "sha1": "2070dd270aeac5c8f99150bfe7085acdd0603a12"
-  },
-  {
-   "nome": "ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
-   "url": "https://edge.forgecdn.net/files/8218/664/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
-   "sha1": "82e4deaa210b75d3b51a268769ad24cc85796235"
-  },
-  {
-   "nome": "gravesog-fabric-26.1.2-1.2.0.jar",
-   "url": "https://edge.forgecdn.net/files/10471/237/gravesog-fabric-26.1.2-1.2.0.jar",
-   "sha1": "d3a06e2350532e8fde034a02fad0b66eb852f83c"
-  },
-  {
-   "nome": "Rampart-fabric-1.1.0-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/9390/462/Rampart-fabric-1.1.0-26.1.2.jar",
-   "sha1": "192a3da090c39424ac3b9f0c2833d801b56185df"
-  },
-  {
-   "nome": "FarmersDelight-26.1-3.6.32-refabricated.jar",
-   "url": "https://edge.forgecdn.net/files/10367/213/FarmersDelight-26.1-3.6.32-refabricated.jar",
-   "sha1": "19c999f7f1ba8b9a980787235c84521d3a39f6da"
-  },
-  {
-   "nome": "Copycats-CreateFly-26.1-v1.25.jar",
-   "url": "https://edge.forgecdn.net/files/10633/651/Copycats-CreateFly-26.1-v1.25.jar",
-   "sha1": "bd1861dccdc5b5f2c2b694314fcf0a84fec8d843"
-  },
-  {
-   "nome": "wizards-fabric-3.1.3.002+26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/9011/613/wizards-fabric-3.1.3.002%2b26.1.2.jar",
-   "sha1": "07d0e5d40766b4b42d4e8b0adbc5af6199e0ddd7"
-  },
-  {
-   "nome": "jei-26.1.2-fabric-29.54.0.123.jar",
-   "url": "https://edge.forgecdn.net/files/9751/896/jei-26.1.2-fabric-29.54.0.123.jar",
-   "sha1": "b125e779d8ec7bedb0e20d26e7e770fa0b2b3a46"
-  },
-  {
-   "nome": "GlitchCore-fabric-26.1.2-26.1.2.0.2.jar",
-   "url": "https://edge.forgecdn.net/files/8109/769/GlitchCore-fabric-26.1.2-26.1.2.0.2.jar",
-   "sha1": "95df0cc986d83334ea52c067ef07cd67306fd86a"
-  },
-  {
-   "nome": "continuity-3.0.1-beta.2+26.1.jar",
-   "url": "https://edge.forgecdn.net/files/7901/855/continuity-3.0.1-beta.2%2b26.1.jar",
-   "sha1": "be4bf927bbb84f0f57783aea8c6624890680b4d2"
-  },
-  {
-   "nome": "create-fly-26.1.2-6.0.9-4.jar",
-   "url": "https://edge.forgecdn.net/files/8250/336/create-fly-26.1.2-6.0.9-4.jar",
-   "sha1": "7a60216e4deb604a1205a4a62b6f75bc5dc37adb"
-  },
-  {
-   "nome": "FallingTree-26.1.2-25.jar",
-   "url": "https://edge.forgecdn.net/files/9264/745/FallingTree-26.1.2-25.jar",
-   "sha1": "3ab1430e1381249b868189081649fecd02b40afa"
-  },
-  {
-   "nome": "PlayerAnimationLibMerged-1.2.10-mc.26.1.jar",
-   "url": "",
-   "sha1": "52eb58c69116c22fbc97205d2e4fdafb46cae19b"
-  },
-  {
-   "nome": "waystones-fabric-26.1.2-26.1.2.19.jar",
-   "url": "https://edge.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar",
-   "sha1": "5517b6347ce8da8bc34599caef9100295f252438"
-  },
-  {
-   "nome": "artifacts-fabric-15.1.3.jar",
-   "url": "https://edge.forgecdn.net/files/8814/236/artifacts-fabric-15.1.3.jar",
-   "sha1": "34787731f68022c862035033c3389e88e4cd25d8"
-  },
-  {
-   "nome": "mcw-bridges-3.1.2-mc26.1fabric.jar",
-   "url": "https://edge.forgecdn.net/files/7810/29/mcw-bridges-3.1.2-mc26.1fabric.jar",
-   "sha1": "b86f331cab0a8bf03b2a4cd0e504100b85028390"
-  },
-  {
-   "nome": "Explorify-v1.6.6.mod.jar",
-   "url": "https://edge.forgecdn.net/files/9509/145/Explorify-v1.6.6.mod.jar",
-   "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063"
-  },
-  {
-   "nome": "CreateDeco-2.1.3.4-fly-mc26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10454/788/CreateDeco-2.1.3.4-fly-mc26.1.jar",
-   "sha1": "3346726cae0f3f6b1ce5b46570301ddf574d5e56"
-  },
-  {
-   "nome": "skywyrms-2.0.9-fabric-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10438/515/skywyrms-2.0.9-fabric-26.1.2.jar",
-   "sha1": "ce3ab53641b3433cb9013832918f6ba3d6e4743c"
-  },
-  {
-   "nome": "weaponmaster-fabric-26.1.1-4.4.4.jar",
-   "url": "https://edge.forgecdn.net/files/7856/459/weaponmaster-fabric-26.1.1-4.4.4.jar",
-   "sha1": "6b8f216252a64981e1060fe7b8f851f1e52db706"
-  },
-  {
-   "nome": "cullleaves-fabric-4.1.2+26.1.jar",
-   "url": "https://edge.forgecdn.net/files/7830/404/cullleaves-fabric-4.1.2%2b26.1.jar",
-   "sha1": "02fc6f553350be9a87b6c91bb4f72bbcc669b5b1"
-  },
-  {
-   "nome": "twilightforest-fabric-26.1.2-4.9.855.jar",
-   "url": "https://edge.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
-   "sha1": "c52c25f034f5e89800203b72dccb9787dce605fa"
-  },
-  {
-   "nome": "lithium-fabric-0.24.7+mc26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8533/267/lithium-fabric-0.24.7%2bmc26.1.2.jar",
-   "sha1": "7959f418969ee8bfe50c0f21f352ed08b382f133"
-  },
-  {
-   "nome": "citadelfabric-26.1-1.3.0.jar",
-   "url": "https://edge.forgecdn.net/files/10511/339/citadelfabric-26.1-1.3.0.jar",
-   "sha1": "fe273c9718f93eaac32cbe5f7ff139042f74c77f"
-  },
-  {
-   "nome": "khazodacore-fabric-1.2.1-26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10579/426/khazodacore-fabric-1.2.1-26.1.jar",
-   "sha1": "a5e653cd386c77df12d7283d2a43d1da4e30f891"
-  },
-  {
-   "nome": "notenoughanimations-fabric-1.12.8-mc26.1.jar",
-   "url": "",
-   "sha1": "1b2a5675d2674897b637e5980a481564efd5d5ac"
-  },
-  {
-   "nome": "AttributeFix-fabric-MC26.1.2-26.1.2.3.jar",
-   "url": "https://edge.forgecdn.net/files/8383/509/AttributeFix-fabric-MC26.1.2-26.1.2.3.jar",
-   "sha1": "4f2789d6aefada4dfc48438e41f45fc06aa24076"
-  },
-  {
-   "nome": "puzzleslib-v26.1.16-mc26.1.x+fabric.jar",
-   "url": "https://edge.forgecdn.net/files/9129/961/puzzleslib-v26.1.16-mc26.1.x%2bfabric.jar",
-   "sha1": "f0c40b38e955c5b077092fe7617ee3c76b78c1cb"
-  },
-  {
-   "nome": "fabric-api-0.155.5-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10272/765/fabric-api-0.155.5-26.1.2.jar",
-   "sha1": "c4ff5bd0bd135074b5618cb3845f0f3c6e94bd86"
-  },
-  {
-   "nome": "[fabric]ctov-26-4.0.0.jar",
-   "url": "https://edge.forgecdn.net/files/8547/428/%5bfabric%5dctov-26-4.0.0.jar",
-   "sha1": "f9feadacc0aecbc8d607f0cf948064959d08373d"
-  },
-  {
-   "nome": "balm-fabric-26.1.2-26.1.2.16.jar",
-   "url": "https://edge.forgecdn.net/files/10032/236/balm-fabric-26.1.2-26.1.2.16.jar",
-   "sha1": "a927a1cad27bdf39753fb1f470235800d0fba393"
-  },
-  {
-   "nome": "puffish_skills-0.19.2-26.1-fabric.jar",
-   "url": "https://edge.forgecdn.net/files/9101/395/puffish_skills-0.19.2-26.1-fabric.jar",
-   "sha1": "f584beb228a7aab7527400fdbecb336395d7a706"
-  },
-  {
-   "nome": "supplementaries-26.1.2-4.0.4-fabric.jar",
-   "url": "https://edge.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar",
-   "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7"
-  },
-  {
-   "nome": "Steam_Rails-1.7.4-fly-mc26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10454/772/Steam_Rails-1.7.4-fly-mc26.1.jar",
-   "sha1": "7d95512e25088304f274ebb1b1b3961a735e8ac4"
-  },
-  {
-   "nome": "spell_engine-fabric-1.10.9+26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/9011/856/spell_engine-fabric-1.10.9%2b26.1.2.jar",
-   "sha1": "13c4c0a07293ea44abbb232281d1978744244293"
-  },
-  {
-   "nome": "supermartijn642corelib-1.1.29-fabric-mc26.1.jar",
-   "url": "https://edge.forgecdn.net/files/10414/212/supermartijn642corelib-1.1.29-fabric-mc26.1.jar",
-   "sha1": "bf81098e3b52cfa40e418bf20ec80f901f30f68e"
-  },
-  {
-   "nome": "EnchantmentDescriptions-fabric-MC26.1.2-26.1.2.6.jar",
-   "url": "https://edge.forgecdn.net/files/8692/949/EnchantmentDescriptions-fabric-MC26.1.2-26.1.2.6.jar",
-   "sha1": "677ca7c0e21de97e506110583b64af0caf1aceb3"
-  },
-  {
-   "nome": "skinlayers3d-fabric-1.12.0-mc26.1.jar",
-   "url": "",
-   "sha1": "495b4ede6f07e5a97eaf50ecd11fb4307bde53f1"
-  },
-  {
-   "nome": "ResourcefulConfig-4.0.1.jar",
-   "url": "https://edge.forgecdn.net/files/7872/555/ResourcefulConfig-4.0.1.jar",
-   "sha1": "96c6afabeec4f7c0468bb17b3c29fb1bb6aa0125"
-  },
-  {
-   "nome": "cristellib-fabric-26.1.2-3.1.13.jar",
-   "url": "https://edge.forgecdn.net/files/8921/444/cristellib-fabric-26.1.2-3.1.13.jar",
-   "sha1": "3470c3d2b95735b573c51879fc55edf86f03add1"
-  },
-  {
-   "nome": "iceandfire-fabric-2.1.13-beta.20-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10648/621/iceandfire-fabric-2.1.13-beta.20-26.1.2.jar",
-   "sha1": "9aa82d4bd9d50ea6383393577b443b1d26b8c45f"
-  },
-  {
-   "nome": "spell_power-fabric-1.6.2+26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8868/333/spell_power-fabric-1.6.2%2b26.1.2.jar",
-   "sha1": "10ab9c6c04f33706e031f0f69f5d4c2fe13373d0"
+   "nome": "journeymap-fabric-26.1.2-6.0.12.jar",
+   "url": "https://edge.forgecdn.net/files/10140/871/journeymap-fabric-26.1.2-6.0.12.jar",
+   "sha1": "0dca7d1d737ebaf538391a733da07ac160342a28"
   },
   {
    "nome": "mezz_config-26.1.2-fabric-0.7.6.jar",
@@ -1780,79 +1565,24 @@
    "sha1": "fec59aa4095455bed74181b3a0061f94cc2fd930"
   },
   {
-   "nome": "lambdynamiclights-4.11.3-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10123/600/lambdynamiclights-4.11.3-26.1.2.jar",
-   "sha1": "f2baf4ba025e85f1ca137765e23e30269b27d8b0"
+   "nome": "jei-26.1.2-fabric-29.54.0.123.jar",
+   "url": "https://edge.forgecdn.net/files/9751/896/jei-26.1.2-fabric-29.54.0.123.jar",
+   "sha1": "b125e779d8ec7bedb0e20d26e7e770fa0b2b3a46"
   },
   {
-   "nome": "cloth-config-26.1.170.jar",
-   "url": "https://edge.forgecdn.net/files/10271/457/cloth-config-26.1.170.jar",
-   "sha1": "f04f0a97211de24f9a56ab75398d6f17263d2fa9"
+   "nome": "weaponmaster-fabric-26.1.1-4.4.4.jar",
+   "url": "https://edge.forgecdn.net/files/7856/459/weaponmaster-fabric-26.1.1-4.4.4.jar",
+   "sha1": "6b8f216252a64981e1060fe7b8f851f1e52db706"
   },
   {
-   "nome": "architectury-fabric-20.2.21.jar",
-   "url": "https://edge.forgecdn.net/files/10583/310/architectury-fabric-20.2.21.jar",
-   "sha1": "19896b6abfe6e94e0308f02c9f398a5456fa2c60"
+   "nome": "iris-fabric-1.11.4+mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8868/955/iris-fabric-1.11.4%2bmc26.1.2.jar",
+   "sha1": "6a345caf8850e38dccd076f984cf02d6ec39ed83"
   },
   {
-   "nome": "bettercombat-fabric-3.2.2+26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8486/484/bettercombat-fabric-3.2.2%2b26.1.2.jar",
-   "sha1": "17bd91141c0329fea28bfc09d4a91592dd75375a"
-  },
-  {
-   "nome": "variantsandventures-fabric-1.0.31-mc26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10323/43/variantsandventures-fabric-1.0.31-mc26.1.2.jar",
-   "sha1": "33fed1171363f151465331d8e0c87038214e8ff2"
-  },
-  {
-   "nome": "ogcore-fabric-26.1.2-1.5.0.jar",
-   "url": "https://edge.forgecdn.net/files/10340/449/ogcore-fabric-26.1.2-1.5.0.jar",
-   "sha1": "d81392636d9f215168c6e04c1338ff92af685b25"
-  },
-  {
-   "nome": "yet_another_config_lib_v3-3.9.12-26.1-fabric.jar",
-   "url": "https://edge.forgecdn.net/files/10154/152/yet_another_config_lib_v3-3.9.12-26.1-fabric.jar",
-   "sha1": "a70a729ca776269211d5c3106d6721d0f629f8ed"
-  },
-  {
-   "nome": "alexsmobsfabric-26.1-1.3.0.jar",
-   "url": "https://edge.forgecdn.net/files/10511/554/alexsmobsfabric-26.1-1.3.0.jar",
-   "sha1": "7f14265b9868d9481fb23841959d568c9da78cce"
-  },
-  {
-   "nome": "BiomesOPlenty-fabric-26.1.2-26.1.2.0.16.jar",
-   "url": "https://edge.forgecdn.net/files/8203/355/BiomesOPlenty-fabric-26.1.2-26.1.2.0.16.jar",
-   "sha1": "c3a31a9a9593da99cc673754e7b78baf5d608666"
-  },
-  {
-   "nome": "sound-physics-remastered-fabric-1.5.5-26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/10138/962/sound-physics-remastered-fabric-1.5.5-26.1.2.jar",
-   "sha1": "d47b768db41773a5f9d495862b10a6b09cbd52bf"
-  },
-  {
-   "nome": "mcw-doors-1.1.5-mc26.1fabric.jar",
-   "url": "https://edge.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar",
-   "sha1": "a6a9a578b4753ae52d096c604bb1dfbe8764f543"
-  },
-  {
-   "nome": "trashslot-fabric-26.1.2-26.1.2.5.jar",
-   "url": "https://edge.forgecdn.net/files/9406/266/trashslot-fabric-26.1.2-26.1.2.5.jar",
-   "sha1": "1fc27d51864d9b925508dd22a2482c3f9143378c"
-  },
-  {
-   "nome": "mcw-lights-1.1.5-mc26.1fabric.jar",
-   "url": "https://edge.forgecdn.net/files/7817/813/mcw-lights-1.1.5-mc26.1fabric.jar",
-   "sha1": "679476773db96d2800dece8a40df4cd173c5fcb7"
-  },
-  {
-   "nome": "PrickleMC-fabric-MC26.1.2-26.1.2.6.jar",
-   "url": "https://edge.forgecdn.net/files/8397/190/PrickleMC-fabric-MC26.1.2-26.1.2.6.jar",
-   "sha1": "a086f3e02625ea6d7d17eae649c09e190e3442b5"
-  },
-  {
-   "nome": "sodium-fabric-0.9.2+mc26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8859/589/sodium-fabric-0.9.2%2bmc26.1.2.jar",
-   "sha1": "d107b02081262e243e80559192a2de86007155d6"
+   "nome": "regions-unexplored-0.7.0+beta4-fabric-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9251/785/regions-unexplored-0.7.0%2bbeta4-fabric-26.1.jar",
+   "sha1": "2816d038c432ccface7ea14811450589bcac8d48"
   },
   {
    "nome": "shogi-fabric-26.1.2-26.1.2.12.jar",
@@ -1865,54 +1595,34 @@
    "sha1": "9fdedaea3b8b3ffe2761b9746bc8a41df9ab0f48"
   },
   {
-   "nome": "spark-1.10.199-fabric.jar",
-   "url": "https://edge.forgecdn.net/files/10143/612/spark-1.10.199-fabric.jar",
-   "sha1": "2c95e04736646da11e6283335e1272a4e63507c9"
+   "nome": "ResourcefulConfig-4.0.1.jar",
+   "url": "https://edge.forgecdn.net/files/7872/555/ResourcefulConfig-4.0.1.jar",
+   "sha1": "96c6afabeec4f7c0468bb17b3c29fb1bb6aa0125"
   },
   {
-   "nome": "structure_pool_api-fabric-1.3.0+26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8814/706/structure_pool_api-fabric-1.3.0%2b26.1.2.jar",
-   "sha1": "ee1422370115bf95e188f257de39729137a1aa6b"
+   "nome": "mcw-doors-1.1.5-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7818/306/mcw-doors-1.1.5-mc26.1fabric.jar",
+   "sha1": "a6a9a578b4753ae52d096c604bb1dfbe8764f543"
   },
   {
-   "nome": "appleskin-fabric-mc26.1.2-3.0.10.jar",
-   "url": "https://edge.forgecdn.net/files/8254/965/appleskin-fabric-mc26.1.2-3.0.10.jar",
-   "sha1": "8100276373646b6740bf20be59e9d8ed7ba24579"
+   "nome": "cookingforblockheads-fabric-26.1.2-26.1.2.8.jar",
+   "url": "https://edge.forgecdn.net/files/10031/592/cookingforblockheads-fabric-26.1.2-26.1.2.8.jar",
+   "sha1": "da94b2fb7c8e71c0f766a9abee69782869b86155"
   },
   {
-   "nome": "moonlight-26.1.2-4.4.7-fabric.jar",
-   "url": "https://edge.forgecdn.net/files/10427/970/moonlight-26.1.2-4.4.7-fabric.jar",
-   "sha1": "e81c89da3ac7820516d23c109655e72285e1934c"
+   "nome": "PrickleMC-fabric-MC26.1.2-26.1.2.6.jar",
+   "url": "https://edge.forgecdn.net/files/8397/190/PrickleMC-fabric-MC26.1.2-26.1.2.6.jar",
+   "sha1": "a086f3e02625ea6d7d17eae649c09e190e3442b5"
   },
   {
-   "nome": "bundle-api-fabric-3.0.0+26.1.2.jar",
-   "url": "https://edge.forgecdn.net/files/8813/806/bundle-api-fabric-3.0.0%2b26.1.2.jar",
-   "sha1": "f5d09fc8be3013b468c7dddbb97806ab396a1a90"
+   "nome": "ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
+   "url": "https://edge.forgecdn.net/files/8218/664/ForgeConfigAPIPort-v26.1.5-mc26.1.x-Fabric.jar",
+   "sha1": "82e4deaa210b75d3b51a268769ad24cc85796235"
   },
   {
-   "nome": "toms_storage_fabric-26.1-2.10.3.jar",
-   "url": "https://edge.forgecdn.net/files/9196/253/toms_storage_fabric-26.1-2.10.3.jar",
-   "sha1": "abde577abe3443bd6406750cc656f911558a0407"
-  },
-  {
-   "nome": "Structory_26.2_v1.3.7.jar",
-   "url": "",
-   "sha1": "8a9a1a1b3f74398310420b6fbe2c26ef142bed42"
-  },
-  {
-   "nome": "inventoryessentials-fabric-26.1.2-26.1.2.8.jar",
-   "url": "https://edge.forgecdn.net/files/10034/49/inventoryessentials-fabric-26.1.2-26.1.2.8.jar",
-   "sha1": "8d152e8b3ce989c16a936b6bd598909a2583973c"
-  },
-  {
-   "nome": "journeymap-fabric-26.1.2-6.0.12.jar",
-   "url": "https://edge.forgecdn.net/files/10140/871/journeymap-fabric-26.1.2-6.0.12.jar",
-   "sha1": "0dca7d1d737ebaf538391a733da07ac160342a28"
-  },
-  {
-   "nome": "BetterAdvancements-Fabric-26.1.2-0.6.0.76.jar",
-   "url": "https://edge.forgecdn.net/files/8569/735/BetterAdvancements-Fabric-26.1.2-0.6.0.76.jar",
-   "sha1": "a0b4b903924b4e2008a162911fb64890e89cf8c2"
+   "nome": "visuality-0.7.13+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/7821/714/visuality-0.7.13%2b26.1.jar",
+   "sha1": "ff350d5d1253285f9a19f05f8e44d2403215b61d"
   },
   {
    "nome": "shatterlib-fabric-0.7.0.2-26.1.2.jar",
@@ -1920,9 +1630,299 @@
    "sha1": "c494ea73b603a50578f334d15703731a88b2059b"
   },
   {
-   "nome": "EmeraldEquipment-2.0.0-Fabric-26.1.2.jar",
+   "nome": "puzzleslib-v26.1.16-mc26.1.x+fabric.jar",
+   "url": "https://edge.forgecdn.net/files/9129/961/puzzleslib-v26.1.16-mc26.1.x%2bfabric.jar",
+   "sha1": "f0c40b38e955c5b077092fe7617ee3c76b78c1cb"
+  },
+  {
+   "nome": "lithostitched-1.8.1-fabric-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9170/253/lithostitched-1.8.1-fabric-26.1.jar",
+   "sha1": "70e7e5c89315a7e30bb7c05b3a5d9f093deb635a"
+  },
+  {
+   "nome": "trinkets-4.0.1+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/8978/730/trinkets-4.0.1%2b26.1.jar",
+   "sha1": "2070dd270aeac5c8f99150bfe7085acdd0603a12"
+  },
+  {
+   "nome": "variantsandventures-fabric-1.0.31-mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10323/43/variantsandventures-fabric-1.0.31-mc26.1.2.jar",
+   "sha1": "33fed1171363f151465331d8e0c87038214e8ff2"
+  },
+  {
+   "nome": "TerraBlender-fabric-26.1.2-26.1.2.0.3.jar",
+   "url": "https://edge.forgecdn.net/files/8384/530/TerraBlender-fabric-26.1.2-26.1.2.0.3.jar",
+   "sha1": "aff153643fd4b18e842e64429e20bcc459e9aab9"
+  },
+  {
+   "nome": "waystones-fabric-26.1.2-26.1.2.19.jar",
+   "url": "https://edge.forgecdn.net/files/10031/722/waystones-fabric-26.1.2-26.1.2.19.jar",
+   "sha1": "5517b6347ce8da8bc34599caef9100295f252438"
+  },
+  {
+   "nome": "spell_engine-fabric-1.10.9+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9011/856/spell_engine-fabric-1.10.9%2b26.1.2.jar",
+   "sha1": "13c4c0a07293ea44abbb232281d1978744244293"
+  },
+  {
+   "nome": "khazodacore-fabric-1.2.1-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10579/426/khazodacore-fabric-1.2.1-26.1.jar",
+   "sha1": "a5e653cd386c77df12d7283d2a43d1da4e30f891"
+  },
+  {
+   "nome": "balm-fabric-26.1.2-26.1.2.16.jar",
+   "url": "https://edge.forgecdn.net/files/10032/236/balm-fabric-26.1.2-26.1.2.16.jar",
+   "sha1": "a927a1cad27bdf39753fb1f470235800d0fba393"
+  },
+  {
+   "nome": "PlayerAnimationLibMerged-1.2.10-mc.26.1.jar",
    "url": "",
-   "sha1": "0d34551911fefbd9833fa6632a030a4588a26d07"
+   "sha1": "52eb58c69116c22fbc97205d2e4fdafb46cae19b"
+  },
+  {
+   "nome": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+   "url": "https://edge.forgecdn.net/files/10171/268/MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+   "sha1": "f4e15bade06a4fb9c34c6a839b2c8da2abeca185"
+  },
+  {
+   "nome": "supplementaries-26.1.2-4.0.4-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10136/753/supplementaries-26.1.2-4.0.4-fabric.jar",
+   "sha1": "6406525070b7e8d7991a256b062af11b0ede95d7"
+  },
+  {
+   "nome": "create-fly-26.1.2-6.0.9-4.jar",
+   "url": "https://edge.forgecdn.net/files/8250/336/create-fly-26.1.2-6.0.9-4.jar",
+   "sha1": "7a60216e4deb604a1205a4a62b6f75bc5dc37adb"
+  },
+  {
+   "nome": "[fabric]ctov-26-4.0.0.jar",
+   "url": "https://edge.forgecdn.net/files/8547/428/%5bfabric%5dctov-26-4.0.0.jar",
+   "sha1": "f9feadacc0aecbc8d607f0cf948064959d08373d"
+  },
+  {
+   "nome": "notenoughanimations-fabric-1.12.8-mc26.1.jar",
+   "url": "",
+   "sha1": "1b2a5675d2674897b637e5980a481564efd5d5ac"
+  },
+  {
+   "nome": "skywyrms-2.0.9-fabric-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10438/515/skywyrms-2.0.9-fabric-26.1.2.jar",
+   "sha1": "ce3ab53641b3433cb9013832918f6ba3d6e4743c"
+  },
+  {
+   "nome": "alexsmobsfabric-26.1-1.3.0.jar",
+   "url": "https://edge.forgecdn.net/files/10511/554/alexsmobsfabric-26.1-1.3.0.jar",
+   "sha1": "7f14265b9868d9481fb23841959d568c9da78cce"
+  },
+  {
+   "nome": "cozys-improved-cats-2.3-fabric-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9876/495/cozys-improved-cats-2.3-fabric-26.1.2.jar",
+   "sha1": "93512284bdf73a0bf76218976f94f2aa4d0e3277"
+  },
+  {
+   "nome": "CreateDeco-2.1.3.4-fly-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10454/788/CreateDeco-2.1.3.4-fly-mc26.1.jar",
+   "sha1": "3346726cae0f3f6b1ce5b46570301ddf574d5e56"
+  },
+  {
+   "nome": "puffish_skills-0.19.2-26.1-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/9101/395/puffish_skills-0.19.2-26.1-fabric.jar",
+   "sha1": "f584beb228a7aab7527400fdbecb336395d7a706"
+  },
+  {
+   "nome": "GlitchCore-fabric-26.1.2-26.1.2.0.2.jar",
+   "url": "https://edge.forgecdn.net/files/8109/769/GlitchCore-fabric-26.1.2-26.1.2.0.2.jar",
+   "sha1": "95df0cc986d83334ea52c067ef07cd67306fd86a"
+  },
+  {
+   "nome": "bundle-api-fabric-3.0.0+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8813/806/bundle-api-fabric-3.0.0%2b26.1.2.jar",
+   "sha1": "f5d09fc8be3013b468c7dddbb97806ab396a1a90"
+  },
+  {
+   "nome": "appleskin-fabric-mc26.1.2-3.0.10.jar",
+   "url": "https://edge.forgecdn.net/files/8254/965/appleskin-fabric-mc26.1.2-3.0.10.jar",
+   "sha1": "8100276373646b6740bf20be59e9d8ed7ba24579"
+  },
+  {
+   "nome": "AttributeFix-fabric-MC26.1.2-26.1.2.3.jar",
+   "url": "https://edge.forgecdn.net/files/8383/509/AttributeFix-fabric-MC26.1.2-26.1.2.3.jar",
+   "sha1": "4f2789d6aefada4dfc48438e41f45fc06aa24076"
+  },
+  {
+   "nome": "sodium-fabric-0.9.2+mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8859/589/sodium-fabric-0.9.2%2bmc26.1.2.jar",
+   "sha1": "d107b02081262e243e80559192a2de86007155d6"
+  },
+  {
+   "nome": "continuity-3.0.1-beta.2+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/7901/855/continuity-3.0.1-beta.2%2b26.1.jar",
+   "sha1": "be4bf927bbb84f0f57783aea8c6624890680b4d2"
+  },
+  {
+   "nome": "skinlayers3d-fabric-1.12.0-mc26.1.jar",
+   "url": "",
+   "sha1": "495b4ede6f07e5a97eaf50ecd11fb4307bde53f1"
+  },
+  {
+   "nome": "cullleaves-fabric-4.1.2+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/7830/404/cullleaves-fabric-4.1.2%2b26.1.jar",
+   "sha1": "02fc6f553350be9a87b6c91bb4f72bbcc669b5b1"
+  },
+  {
+   "nome": "lithium-fabric-0.24.7+mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8533/267/lithium-fabric-0.24.7%2bmc26.1.2.jar",
+   "sha1": "7959f418969ee8bfe50c0f21f352ed08b382f133"
+  },
+  {
+   "nome": "mcw-lights-1.1.5-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7817/813/mcw-lights-1.1.5-mc26.1fabric.jar",
+   "sha1": "679476773db96d2800dece8a40df4cd173c5fcb7"
+  },
+  {
+   "nome": "structure_pool_api-fabric-1.3.0+26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/8814/706/structure_pool_api-fabric-1.3.0%2b26.1.2.jar",
+   "sha1": "ee1422370115bf95e188f257de39729137a1aa6b"
+  },
+  {
+   "nome": "hangglider-v26.1.2-mc26.1.x+fabric.jar",
+   "url": "https://edge.forgecdn.net/files/8982/541/hangglider-v26.1.2-mc26.1.x%2bfabric.jar",
+   "sha1": "310c771d9b3e71c2748953a30b9e55b92c6f83dd"
+  },
+  {
+   "nome": "basicweapons-fabric-2.4.2+26.1.jar",
+   "url": "https://edge.forgecdn.net/files/9031/494/basicweapons-fabric-2.4.2%2b26.1.jar",
+   "sha1": "e7e2a962fc732f961008c0ffc8236224444d2bc3"
+  },
+  {
+   "nome": "FarmersDelight-26.1-3.6.32-refabricated.jar",
+   "url": "https://edge.forgecdn.net/files/10367/213/FarmersDelight-26.1-3.6.32-refabricated.jar",
+   "sha1": "19c999f7f1ba8b9a980787235c84521d3a39f6da"
+  },
+  {
+   "nome": "betterarcheology-fabric-26.1.2-1.3.9.jar",
+   "url": "https://edge.forgecdn.net/files/9099/958/betterarcheology-fabric-26.1.2-1.3.9.jar",
+   "sha1": "74d78f34a547d40fe83543b695cb6f7e3fc6080c"
+  },
+  {
+   "nome": "supermartijn642corelib-1.1.29-fabric-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10414/212/supermartijn642corelib-1.1.29-fabric-mc26.1.jar",
+   "sha1": "bf81098e3b52cfa40e418bf20ec80f901f30f68e"
+  },
+  {
+   "nome": "t_and_t-fabric-neoforge-1.13.11.jar",
+   "url": "https://edge.forgecdn.net/files/7886/369/t_and_t-fabric-neoforge-1.13.11.jar",
+   "sha1": "4cd47ac4de700ff8dc4d5c0cbfe9d2bf1535a92a"
+  },
+  {
+   "nome": "Structory_26.2_v1.3.7.jar",
+   "url": "",
+   "sha1": "8a9a1a1b3f74398310420b6fbe2c26ef142bed42"
+  },
+  {
+   "nome": "mcw-furniture-3.4.2-mc26.1fabric.jar",
+   "url": "https://edge.forgecdn.net/files/7925/139/mcw-furniture-3.4.2-mc26.1fabric.jar",
+   "sha1": "576588f74667d00eb5735079967ed02894717cd6"
+  },
+  {
+   "nome": "citadelfabric-26.1-1.3.0.jar",
+   "url": "https://edge.forgecdn.net/files/10511/339/citadelfabric-26.1-1.3.0.jar",
+   "sha1": "fe273c9718f93eaac32cbe5f7ff139042f74c77f"
+  },
+  {
+   "nome": "friendsandfoes-fabric-5.0.9-mc26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10449/472/friendsandfoes-fabric-5.0.9-mc26.1.2.jar",
+   "sha1": "cd34e77d4bad31ee8dcc2252498fde17b96404e0"
+  },
+  {
+   "nome": "twilightforest-fabric-26.1.2-4.9.855.jar",
+   "url": "https://edge.forgecdn.net/files/10175/45/twilightforest-fabric-26.1.2-4.9.855.jar",
+   "sha1": "c52c25f034f5e89800203b72dccb9787dce605fa"
+  },
+  {
+   "nome": "iceandfire-fabric-2.1.13-beta.20-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10648/621/iceandfire-fabric-2.1.13-beta.20-26.1.2.jar",
+   "sha1": "9aa82d4bd9d50ea6383393577b443b1d26b8c45f"
+  },
+  {
+   "nome": "architectury-fabric-20.2.21.jar",
+   "url": "https://edge.forgecdn.net/files/10583/310/architectury-fabric-20.2.21.jar",
+   "sha1": "19896b6abfe6e94e0308f02c9f398a5456fa2c60"
+  },
+  {
+   "nome": "world-bosses-fabric-26.1.2-2.1.0.jar",
+   "url": "https://edge.forgecdn.net/files/9984/317/world-bosses-fabric-26.1.2-2.1.0.jar",
+   "sha1": "0020a3e334e33d05f7533a63ee8ca90faae12218"
+  },
+  {
+   "nome": "Rampart-fabric-1.1.0-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/9390/462/Rampart-fabric-1.1.0-26.1.2.jar",
+   "sha1": "192a3da090c39424ac3b9f0c2833d801b56185df"
+  },
+  {
+   "nome": "BetterAdvancements-Fabric-26.1.2-0.6.0.76.jar",
+   "url": "https://edge.forgecdn.net/files/8569/735/BetterAdvancements-Fabric-26.1.2-0.6.0.76.jar",
+   "sha1": "a0b4b903924b4e2008a162911fb64890e89cf8c2"
+  },
+  {
+   "nome": "EnchantmentDescriptions-fabric-MC26.1.2-26.1.2.6.jar",
+   "url": "https://edge.forgecdn.net/files/8692/949/EnchantmentDescriptions-fabric-MC26.1.2-26.1.2.6.jar",
+   "sha1": "677ca7c0e21de97e506110583b64af0caf1aceb3"
+  },
+  {
+   "nome": "sound-physics-remastered-fabric-1.5.5-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10138/962/sound-physics-remastered-fabric-1.5.5-26.1.2.jar",
+   "sha1": "d47b768db41773a5f9d495862b10a6b09cbd52bf"
+  },
+  {
+   "nome": "fabric-api-0.155.5-26.1.2.jar",
+   "url": "https://edge.forgecdn.net/files/10272/765/fabric-api-0.155.5-26.1.2.jar",
+   "sha1": "c4ff5bd0bd135074b5618cb3845f0f3c6e94bd86"
+  },
+  {
+   "nome": "inventoryessentials-fabric-26.1.2-26.1.2.8.jar",
+   "url": "https://edge.forgecdn.net/files/10034/49/inventoryessentials-fabric-26.1.2-26.1.2.8.jar",
+   "sha1": "8d152e8b3ce989c16a936b6bd598909a2583973c"
+  },
+  {
+   "nome": "cloth-config-26.1.170.jar",
+   "url": "https://edge.forgecdn.net/files/10271/457/cloth-config-26.1.170.jar",
+   "sha1": "f04f0a97211de24f9a56ab75398d6f17263d2fa9"
+  },
+  {
+   "nome": "yet_another_config_lib_v3-3.9.12-26.1-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10154/152/yet_another_config_lib_v3-3.9.12-26.1-fabric.jar",
+   "sha1": "a70a729ca776269211d5c3106d6721d0f629f8ed"
+  },
+  {
+   "nome": "fallingleaves-2.0.9-26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10187/791/fallingleaves-2.0.9-26.1.jar",
+   "sha1": "5d914de3571b12594104abd5739967e63b22ec65"
+  },
+  {
+   "nome": "spark-1.10.199-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10143/612/spark-1.10.199-fabric.jar",
+   "sha1": "2c95e04736646da11e6283335e1272a4e63507c9"
+  },
+  {
+   "nome": "moonlight-26.1.2-4.4.7-fabric.jar",
+   "url": "https://edge.forgecdn.net/files/10427/970/moonlight-26.1.2-4.4.7-fabric.jar",
+   "sha1": "e81c89da3ac7820516d23c109655e72285e1934c"
+  },
+  {
+   "nome": "BiomesOPlenty-fabric-26.1.2-26.1.2.0.16.jar",
+   "url": "https://edge.forgecdn.net/files/8203/355/BiomesOPlenty-fabric-26.1.2-26.1.2.0.16.jar",
+   "sha1": "c3a31a9a9593da99cc673754e7b78baf5d608666"
+  },
+  {
+   "nome": "Steam_Rails-1.7.4-fly-mc26.1.jar",
+   "url": "https://edge.forgecdn.net/files/10454/772/Steam_Rails-1.7.4-fly-mc26.1.jar",
+   "sha1": "7d95512e25088304f274ebb1b1b3961a735e8ac4"
+  },
+  {
+   "nome": "Copycats-CreateFly-26.1-v1.25.jar",
+   "url": "https://edge.forgecdn.net/files/10633/651/Copycats-CreateFly-26.1-v1.25.jar",
+   "sha1": "bd1861dccdc5b5f2c2b694314fcf0a84fec8d843"
   }
  ]
 }
