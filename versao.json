@@ -1,6 +1,6 @@
 {
- "versao": "2.28.0",
- "novidade": "Skins de raça, Elfo e Ogro novos, atalhos na tela, missões com os nossos chefes, /lugares, Harpia que voa, foice de verdade e lobo mais forte",
+ "versao": "2.29.0",
+ "novidade": "Tritao, harpia, naga, vampiros, elfos, demonio, servos e invocacoes proibidas; Kraken fluido; criativo organizado",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.28.0.jar",
-   "sha256": "2e54ae29fd439edc71feee00e203eeb3174b07174ec8e5521aa379470ec5cfcc"
+   "caminho": "mods/arvore-de-classes-2.29.0.jar",
+   "sha256": "1538de0b5c5d0c6350f8e33d06e84fa65c8e9a9aec55b12253fe296de06bf6e2"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
@@ -54,6 +54,10 @@
   {
    "caminho": "config/fallingtree.json",
    "sha256": "9704d03d869a866e68c5e783025c8720df6d35e3e76c56080e08e9bf6473a341"
+  },
+  {
+   "caminho": "config/familia_atalhos.txt",
+   "sha256": "94122f6d69a26873a87a35e93ee592ca1fab1a687081838d2a32b48fbd3f445c"
   },
   {
    "caminho": "config/farmersdelight-common.json",

@@ -1,0 +1,4 @@
+key.puffish_skills.open
+key.familia_arvore.atalhos
+key.familia_arvore.raca
+key.familia_arvore.contratos
