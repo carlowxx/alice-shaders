@@ -1,6 +1,6 @@
 {
- "versao": "2.30.0",
- "novidade": "Lugares novos e longe uns dos outros: Taverna viva, Navio, Biblioteca, Santa Aurora e Cemiterio; 42 ajudantes; lycan na lua cheia",
+ "versao": "2.31.0",
+ "novidade": "Tela L limpa: so a Jornada, os opcionais e o Create, com os nossos chefes dentro da historia. Elfo e vampiro de roupa nova. Historia revisada e icones das chaves, luneta, colar e ovos corrigidos",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.30.0.jar",
-   "sha256": "ca082e24553e64121df05e5493ead11eae2365ce78259bceaf4f34e1fb10e3d4"
+   "caminho": "mods/arvore-de-classes-2.31.0.jar",
+   "sha256": "747bc9941449ac1bdbbbed15ae9ee653127b72dfe8bfe0b76ccd73ee227d9281"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
