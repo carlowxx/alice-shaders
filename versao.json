@@ -1,6 +1,6 @@
 {
- "versao": "2.26.1",
- "novidade": "Equilibrio de Lich, Hidra, Ur-Ghast e Rainha da Neve",
+ "versao": "2.27.0",
+ "novidade": "O Kraken: converse com um pescador, ache o naufrágio, leia o diário e chame o bicho no cemitério de navios. Relíquia nova, Olho da Maré, e o Tridente do Abismo.",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.26.1.jar",
-   "sha256": "52bec5c5d677e1a71ff7f08e262d95206e7a02fb81098d96aceaa4873e8d6828"
+   "caminho": "mods/arvore-de-classes-2.27.0.jar",
+   "sha256": "271927072ac26d5e25e8bce6d4db03e1814b36a596490ab6e2e4f74daa1f173b"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
