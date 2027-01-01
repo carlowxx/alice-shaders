@@ -1,6 +1,6 @@
 {
- "versao": "2.26.0",
- "novidade": "Desistentes para convencer, druida conversa com animais, dialogos novos, correcao de um travamento com o Mascarado e equilibrio dos bichos",
+ "versao": "2.26.1",
+ "novidade": "Equilibrio de Lich, Hidra, Ur-Ghast e Rainha da Neve",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.26.0.jar",
-   "sha256": "0db3f679f1c2ba318140e0b559d98ad516fc4912b52af83052e7bdd977947a8e"
+   "caminho": "mods/arvore-de-classes-2.26.1.jar",
+   "sha256": "52bec5c5d677e1a71ff7f08e262d95206e7a02fb81098d96aceaa4873e8d6828"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
