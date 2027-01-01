@@ -1,6 +1,6 @@
 {
- "versao": "2.29.0",
- "novidade": "Tritao, harpia, naga, vampiros, elfos, demonio, servos e invocacoes proibidas; Kraken fluido; criativo organizado",
+ "versao": "2.30.0",
+ "novidade": "Lugares novos e longe uns dos outros: Taverna viva, Navio, Biblioteca, Santa Aurora e Cemiterio; 42 ajudantes; lycan na lua cheia",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.29.0.jar",
-   "sha256": "1538de0b5c5d0c6350f8e33d06e84fa65c8e9a9aec55b12253fe296de06bf6e2"
+   "caminho": "mods/arvore-de-classes-2.30.0.jar",
+   "sha256": "ca082e24553e64121df05e5493ead11eae2365ce78259bceaf4f34e1fb10e3d4"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
