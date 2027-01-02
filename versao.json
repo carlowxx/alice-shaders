@@ -1,6 +1,6 @@
 {
- "versao": "2.32.0",
- "novidade": "Trem Fantasma vira masmorra com o Maquinista, e a Cidade Invertida vira uma cidade inteira",
+ "versao": "2.33.0",
+ "novidade": "O poder da raca muda com a classe: vampiro suga de longe, pacto do demonio por classe, naga desliza com magia",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.32.0.jar",
-   "sha256": "023b0cfb985c70c7587101bd001fbd06b3b295f5812f4655ee8912e32ecf37d9"
+   "caminho": "mods/arvore-de-classes-2.33.0.jar",
+   "sha256": "7208632734659185fb4e48cdfea3afaa41397160dd51e6aeba36f4a9c349279d"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
