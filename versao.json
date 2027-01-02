@@ -1,6 +1,6 @@
 {
- "versao": "2.33.0",
- "novidade": "O poder da raca muda com a classe: vampiro suga de longe, pacto do demonio por classe, naga desliza com magia",
+ "versao": "2.33.1",
+ "novidade": "Naga maga ou necromante nao desliza: essas classes fogem com magia",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.33.0.jar",
-   "sha256": "7208632734659185fb4e48cdfea3afaa41397160dd51e6aeba36f4a9c349279d"
+   "caminho": "mods/arvore-de-classes-2.33.1.jar",
+   "sha256": "348c2d80e46bff3f795e5f7d86fdec0fe9df815d2feeddb7af8563e5586a5f56"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
