@@ -1,6 +1,6 @@
 {
- "versao": "2.33.1",
- "novidade": "Naga maga ou necromante nao desliza: essas classes fogem com magia",
+ "versao": "2.34.0",
+ "novidade": "Magia de sangue e a Adega do Ultimo Gole; conserto das respostas dos moradores",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.33.1.jar",
-   "sha256": "348c2d80e46bff3f795e5f7d86fdec0fe9df815d2feeddb7af8563e5586a5f56"
+   "caminho": "mods/arvore-de-classes-2.34.0.jar",
+   "sha256": "03ee362e9ee14f62d4b811f5786d4d00b29885a29015cc1b50b0cb742b7215d3"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
