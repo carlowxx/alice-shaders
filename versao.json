@@ -1,6 +1,6 @@
 {
- "versao": "2.31.0",
- "novidade": "Tela L limpa: so a Jornada, os opcionais e o Create, com os nossos chefes dentro da historia. Elfo e vampiro de roupa nova. Historia revisada e icones das chaves, luneta, colar e ovos corrigidos",
+ "versao": "2.31.1",
+ "novidade": "Historia em ordem de forca medida, chefes viram para quem esta longe e crescem com o grupo, abas da tela K de volta",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.31.0.jar",
-   "sha256": "747bc9941449ac1bdbbbed15ae9ee653127b72dfe8bfe0b76ccd73ee227d9281"
+   "caminho": "mods/arvore-de-classes-2.31.1.jar",
+   "sha256": "c41606fa91530dd406346a4bc6f31201b73493c3f5083aaa927e7e3eb440671a"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
