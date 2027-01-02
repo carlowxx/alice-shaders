@@ -1,6 +1,6 @@
 {
- "versao": "2.31.2",
- "novidade": "Tres caminhos da Twilight presos no Lich (Minogumelo e Hidra, Cavaleiros e Ur-Ghast, Ieti e Rainha) e dragao de ossos sem salto ao subir e soprar",
+ "versao": "2.32.0",
+ "novidade": "Trem Fantasma vira masmorra com o Maquinista, e a Cidade Invertida vira uma cidade inteira",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.31.2.jar",
-   "sha256": "058b96169872d6ccd4599e92d93c0e6dd9fff06f274ad4b2d01f0a43bcc24689"
+   "caminho": "mods/arvore-de-classes-2.32.0.jar",
+   "sha256": "023b0cfb985c70c7587101bd001fbd06b3b295f5812f4655ee8912e32ecf37d9"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
