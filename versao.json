@@ -1,6 +1,6 @@
 {
- "versao": "2.31.1",
- "novidade": "Historia em ordem de forca medida, chefes viram para quem esta longe e crescem com o grupo, abas da tela K de volta",
+ "versao": "2.31.2",
+ "novidade": "Tres caminhos da Twilight presos no Lich (Minogumelo e Hidra, Cavaleiros e Ur-Ghast, Ieti e Rainha) e dragao de ossos sem salto ao subir e soprar",
  "nossos": [
   "arvore-de-classes-",
   "armas-equilibradas-",
@@ -16,8 +16,8 @@
    "sha256": "8c588b638ed0d4e929472f46c2d2a0237fb0bd9dc26f9e72765eb26bed336e7a"
   },
   {
-   "caminho": "mods/arvore-de-classes-2.31.1.jar",
-   "sha256": "c41606fa91530dd406346a4bc6f31201b73493c3f5083aaa927e7e3eb440671a"
+   "caminho": "mods/arvore-de-classes-2.31.2.jar",
+   "sha256": "058b96169872d6ccd4599e92d93c0e6dd9fff06f274ad4b2d01f0a43bcc24689"
   },
   {
    "caminho": "resourcepacks/Vidro-Bonito.zip",
